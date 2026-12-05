@@ -2,19 +2,19 @@
   "pakistan": {
     "petrol": {
       "name": "Petrol (Premier Euro 5)",
-      "price": 311,
-      "previousPrice": 312,
-      "change": -1,
-      "changePercent": -0.32,
+      "price": 313,
+      "previousPrice": 311,
+      "change": 2,
+      "changePercent": 0.64,
       "unit": "L",
       "status": "verified"
     },
     "diesel": {
       "name": "High-Speed Diesel (Hi-Cetane Euro 5)",
-      "price": 342,
-      "previousPrice": 340,
-      "change": 2,
-      "changePercent": 0.59,
+      "price": 341,
+      "previousPrice": 342,
+      "change": -1,
+      "changePercent": -0.29,
       "unit": "L",
       "status": "verified"
     },
@@ -38,10 +38,10 @@
     },
     "kerosene": {
       "name": "Kerosene Oil (SKO)",
-      "price": 257.67,
-      "previousPrice": 273.22,
-      "change": -15.55,
-      "changePercent": -5.69,
+      "price": 260,
+      "previousPrice": 257.67,
+      "change": 2.33,
+      "changePercent": 0.9,
       "unit": "L",
       "status": "verified"
     },
@@ -56,23 +56,23 @@
     }
   },
   "meta": {
-    "effectiveFrom": "2026-12-04",
+    "effectiveFrom": "2026-12-05",
     "nextExpectedRevision": "December 16, 2026",
-    "lastChecked": "2026-12-04T09:35:14.955Z",
+    "lastChecked": "2026-12-05T00:50:01.210Z",
     "source": "OilPrices.pk (Live OGRA Notified Feed)",
     "isLiveVerified": true
   },
   "exchangeRates": {
     "base": "USD",
-    "lastUpdated": "2026-12-04T09:35:14.431Z",
+    "lastUpdated": "2026-12-05T00:50:00.466Z",
     "rates": {
       "USD": 1,
-      "PKR": 276.32362,
+      "PKR": 276.103197,
       "AED": 3.6725,
       "SAR": 3.75,
-      "GBP": 0.770898,
-      "CAD": 1.426579,
-      "EUR": 0.924132,
+      "GBP": 0.770747,
+      "CAD": 1.422945,
+      "EUR": 0.923803,
       "INR": 95.252751,
       "CNY": 6.706494,
       "AUD": 1.433021,
@@ -88,10 +88,10 @@
       "code": "PK",
       "currency": "PKR",
       "flag": "🇵🇰",
-      "petrolLocal": 311,
-      "dieselLocal": 342,
-      "petrolUsd": 1.125,
-      "dieselUsd": 1.238
+      "petrolLocal": 313,
+      "dieselLocal": 341,
+      "petrolUsd": 1.134,
+      "dieselUsd": 1.235
     },
     {
       "country": "United Arab Emirates",
@@ -226,6 +226,14 @@
   ],
   "history": [
     {
+      "date": "Dec 05, 2026",
+      "petrolPrice": 313,
+      "petrolChange": 2,
+      "dieselPrice": 341,
+      "dieselChange": -1,
+      "notes": "Rate revision recorded from the live price feed."
+    },
+    {
       "date": "Dec 04, 2026",
       "petrolPrice": 311,
       "petrolChange": -1,
@@ -335,14 +343,6 @@
       "petrolChange": -3,
       "dieselPrice": 360,
       "dieselChange": -4,
-      "notes": "Rate revision recorded from the live price feed."
-    },
-    {
-      "date": "Nov 12, 2026",
-      "petrolPrice": 335,
-      "petrolChange": -3,
-      "dieselPrice": 364,
-      "dieselChange": -7,
       "notes": "Rate revision recorded from the live price feed."
     }
   ],
