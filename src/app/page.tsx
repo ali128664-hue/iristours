@@ -16,13 +16,13 @@ import { Metadata } from "next";
 export const revalidate = 3600;
 
 export const metadata: Metadata = {
-  title: { absolute: "Rent a Car in Lahore with Driver from Rs. 7,000/day | Iris Tours" },
-  description: "Rent a car in Lahore with a professional driver. Yaris, Corolla, Civic, Fortuner, Prado, V8, luxury cars and vans for airport, wedding and tours. Book 24/7.",
+  title: { absolute: "Rent a Car in Lahore with Driver | Iris Tours" },
+  description: "Rent a car in Lahore with a driver from Rs. 7,000/day. Compare cars, SUVs and vans for airport transfers, weddings and tours. Request a WhatsApp quote.",
   alternates: {
     canonical: "https://iristours.net",
   },
   openGraph: {
-    title: "Rent a Car in Lahore | Best Luxury Car Rental Service - Iris Tours",
+    title: "Rent a Car in Lahore with Driver | Iris Tours",
     description: "Looking to rent a car in Lahore? Iris Tours offers verified chauffeur-driven cars, luxury SUVs (Prado, Fortuner, V8), executive sedans, and wedding car rentals at transparent daily rates.",
     url: "https://iristours.net",
     siteName: "Iris Tours",

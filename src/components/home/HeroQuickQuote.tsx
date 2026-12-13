@@ -7,7 +7,7 @@ import { Star, ShieldCheck, Clock, Award, Car, MapPin, Calendar } from "lucide-r
 export default function HeroQuickQuote() {
   const [selectedVehicle, setSelectedVehicle] = useState("Toyota Fortuner");
   const [selectedCity, setSelectedCity] = useState("Lahore (DHA / All Areas)");
-  const [selectedDuration, setSelectedDuration] = useState("1-2 Days");
+  const [selectedDuration, setSelectedDuration] = useState("1 Day (City Travel)");
 
   const handleWhatsAppQuote = (e: React.FormEvent) => {
     e.preventDefault();
@@ -19,9 +19,9 @@ I would like an instant rate quote and availability for:
 • Duration: ${selectedDuration}
 • Service: With Driver
 
-Please send me the best discounted quotation. Thank you!`;
+Travel date:\nDestination:\nPlease confirm availability, total charges and booking terms. Thank you!`;
 
-    window.open(`https://wa.me/${phone}?text=${encodeURIComponent(message)}`, "_blank");
+    window.open(`https://wa.me/${phone}?text=${encodeURIComponent(message)}`, "_blank", "noopener,noreferrer");
   };
 
   return (

@@ -111,20 +111,23 @@ export default async function VehicleDetailPage({ params }: Props) {
   );
 
   // WhatsApp number is set in src/lib/site.ts
-  const whatsappUrl = whatsappLink(`Hi Iris Tours! I want to book the ${vehicle.name}. Please share availability and rates.`);
+  const whatsappUrl = whatsappLink(`Hello Iris Tours! I would like a quote for the ${vehicle.name}.\nPickup location:\nDestination:\nTravel date:\nRental duration:\nPlease confirm availability, total charges and booking terms.`);
 
   // Schema.org Product markup — helps Google understand this is a rentable product
   const jsonLd = {
     "@context": "https://schema.org",
-    "@type": "Product",
+    "@type": "Service",
+    serviceType: "Chauffeur-driven car rental",
+    image: vehicle.images.thumbnail.startsWith("http") ? vehicle.images.thumbnail : `https://iristours.net${vehicle.images.thumbnail}`,
+    provider: { "@id": "https://iristours.net" },
     name: `${vehicle.name} Rent a Car Lahore`,
     description: stripMarkdown(vehicle.description),
-    brand: { "@type": "Brand", name: vehicle.brand },
     offers: {
       "@type": "Offer",
       priceCurrency: "PKR",
-      price: vehicle.rent?.daily || 0,
-      availability: "https://schema.org/InStock",
+      price: vehicle.rent.local,
+      url: `https://iristours.net/fleet/${vehicle.slug}`,
+      businessFunction: "http://purl.org/goodrelations/v1#LeaseOut",
       seller: {
         "@type": "LocalBusiness",
         name: "Iris Tours",

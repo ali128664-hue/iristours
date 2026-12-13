@@ -54,6 +54,8 @@ export default function HeroSection() {
     `Pickup: ${pickup}`,
     `Date: ${date || "please suggest"}`,
     `Days: ${days}`,
+    "Destination:",
+    "Please confirm availability, total charges and booking terms.",
   ].join("\n");
 
   const field =
@@ -191,7 +193,7 @@ export default function HeroSection() {
                 className="mt-6 flex w-full items-center justify-center gap-2.5 rounded-full bg-[#25D366] py-4 text-base font-semibold text-white transition-colors hover:bg-[#1eb85a]"
               >
                 <FaWhatsapp size={21} aria-hidden="true" />
-                Send on WhatsApp
+                Request Quote on WhatsApp
               </button>
               <p className="mt-3 text-center text-sm text-text-secondary">
                 Prefer to talk?{" "}

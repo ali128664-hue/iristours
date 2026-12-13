@@ -2,8 +2,8 @@ import { Metadata } from "next";
 import ServicePage from "@/components/services/ServicePage";
 
 export const metadata: Metadata = {
-  title: "Wedding Car Rental in Lahore: Decorated Prado, V8 & Mercedes",
-  description: "Rent luxury wedding cars in Lahore. Mercedes, Audi, Prado, Land Cruiser V8, and limousines with professional uniformed drivers and custom floral decorations. Book 24/7!",
+  title: "Wedding Car Rental Lahore | Prado, V8 & Mercedes",
+  description: "Hire chauffeur-driven wedding cars in Lahore, including Prado, Land Cruiser V8, Mercedes and Audi. Request availability and floral decoration quotes on WhatsApp.",
   alternates: {
     canonical: "https://iristours.net/services/wedding-cars",
   },
@@ -35,9 +35,9 @@ export default function WeddingCarsPage() {
     <ServicePage
       image="/categories/wedding.jpg"
       crumb="Wedding cars"
-      title="Wedding cars in Lahore"
+      title="Luxury Wedding Car Rental in Lahore"
       intro="Decorated Prado, Land Cruiser V8, Mercedes and Audi for the barat, mehndi and valima, with a smartly dressed driver who knows the venue routes."
-      whatsappMessage="Hi Iris Tours! I want to book a wedding car. Date and venue:"
+      whatsappMessage={"Hello Iris Tours! I would like a wedding car quotation.\nWedding date:\nEvent (Barat, Mehndi or Walima):\nPickup location:\nVenue:\nPreferred vehicle:\nNumber of cars:\nRental duration:\nDecoration preference:\nPlease confirm availability, total price and booking terms."}
       features={[
         { title: "Floral decoration", text: "Fresh flower decoration matched to your theme and colours. Tell us what you have in mind." },
         { title: "Smart, punctual drivers", text: "Drivers arrive early, dressed for the occasion, and handle the convoy timing for you." },

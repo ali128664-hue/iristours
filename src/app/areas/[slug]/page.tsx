@@ -88,15 +88,15 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
   const localFaqs = [
     {
       q: `How quickly can I get a rental car delivered in ${area.name}?`,
-      a: `Iris Tours provides prompt doorstep car delivery in ${area.name} within 30 to 45 minutes of booking confirmation. You can reserve directly via WhatsApp or call.`
+      a: `Pickup timing in ${area.name} depends on vehicle availability and your location. Share your pickup address and preferred time on WhatsApp for confirmation.`
     },
     {
       q: `Are professional chauffeurs (drivers) included for rentals in ${area.name}?`,
-      a: `Yes! All our rental vehicles in ${area.name} come with experienced, route-familiar, and courteous chauffeurs to ensure a stress-free travel experience across Lahore and outstation routes.`
+      a: `Yes! All our rental vehicles in ${area.name} come with experienced, route-familiar, and courteous chauffeurs to ensure a stress-free travel experience for local and outstation routes.`
     },
     {
       q: `What types of vehicles can I rent in ${area.name}?`,
-      a: `We maintain an extensive fleet in ${area.name}, including luxury SUVs (Toyota Prado, Land Cruiser V8, Fortuner), executive sedans (Honda Civic, Corolla Altis), budget economy cars (Toyota Yaris), and group vans (Toyota Hiace Grand Cabin, Coasters).`
+      a: `Vehicles available for pickup in ${area.name} may include luxury SUVs (Toyota Prado, Land Cruiser V8, Fortuner), executive sedans (Honda Civic, Corolla Altis), budget economy cars (Toyota Yaris), and group vans (Toyota Hiace Grand Cabin, Coasters).`
     },
     {
       q: `How do I book a rental car in ${area.name}?`,
@@ -147,7 +147,8 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
   // AutoRental LocalBusiness Schema
   const localBusinessSchema = {
     "@context": "https://schema.org",
-    "@type": "AutoRental",
+    "@type": "Service",
+    "serviceType": "Chauffeur-driven car rental",
     "name": `Iris Tours - Rent a Car in ${area.name}`,
     "url": `https://iristours.net/areas/${area.slug}`,
     "telephone": "+923154973906",

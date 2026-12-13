@@ -53,7 +53,6 @@ export const metadata: Metadata = {
     template: "%s | Iris Tours",
   },
   description: "Best rent a car in Lahore with verified professional chauffeurs. Luxury SUVs (Prado, Fortuner, Land Cruiser V8), executive sedans, wedding cars, airport transfers & northern tours at transparent rates. Book 24/7!",
-  keywords: "Rent a car in Lahore, Rent car Lahore, Car rental in Lahore, Luxury car rental Lahore, Car rental with driver Lahore, Prado for rent Lahore, Fortuner for rent Lahore, Land Cruiser V8 for rent Lahore, Wedding cars Lahore, Airport transfer Lahore, Iris Tours Lahore",
   openGraph: {
     title: "Rent a Car in Lahore | Best Luxury Car Rental Service - Iris Tours",
     description: "Best rent a car in Lahore with verified professional chauffeurs. Luxury SUVs, executive sedans, wedding cars, and airport transfers at transparent rates.",

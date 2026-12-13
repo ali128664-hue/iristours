@@ -17,7 +17,7 @@ export const SITE = "https://iristours.net";
 export type SitemapEntry = {
   url: string;
   title: string;
-  lastModified: Date;
+  lastModified?: Date;
   changeFrequency: "daily";
   priority: number;
   image?: string;
@@ -31,11 +31,9 @@ export type SitemapGroup = {
   entries: () => SitemapEntry[];
 };
 
-const now = () => new Date();
 const e = (path: string, title: string, priority: number, extra: Partial<SitemapEntry> = {}): SitemapEntry => ({
   url: `${SITE}${path}`,
   title,
-  lastModified: now(),
   changeFrequency: "daily",
   priority,
   ...extra,
@@ -102,7 +100,7 @@ export const SITEMAP_GROUPS: SitemapGroup[] = [
       return getPostCards().map((p) => {
         const g = guides.find((x) => x.slug === p.slug);
         return e(`/blog/${p.slug}`, p.title, g?.category === "Rent a car" ? 0.9 : 0.8, {
-          lastModified: new Date(g?.updated || p.date || Date.now()),
+          lastModified: g?.updated || p.date ? new Date(g?.updated || p.date) : undefined,
           image: `${SITE}${p.img}`,
           group: p.category === "Guides" ? "More guides" : p.category,
         });
@@ -130,7 +128,7 @@ export function urlsetXml(entries: SitemapEntry[]): string {
     .map(
       (x) => `  <url>
     <loc>${esc(x.url)}</loc>
-    <lastmod>${x.lastModified.toISOString().slice(0, 10)}</lastmod>
+${x.lastModified && Number.isFinite(x.lastModified.getTime()) ? `    <lastmod>${x.lastModified.toISOString().slice(0, 10)}</lastmod>\n` : ""}
     <changefreq>${x.changeFrequency}</changefreq>
     <priority>${x.priority.toFixed(2)}</priority>${x.image ? `\n    <image:image><image:loc>${esc(x.image)}</image:loc></image:image>` : ""}
   </url>`
@@ -146,11 +144,9 @@ ${rows}
 
 /** Sitemap index XML listing every group sitemap */
 export function indexXml(): string {
-  const today = new Date().toISOString().slice(0, 10);
   const items = SITEMAP_GROUPS.map(
     (g) => `  <sitemap>
     <loc>${SITE}/${g.key}-sitemap/sitemap.xml</loc>
-    <lastmod>${today}</lastmod>
   </sitemap>`
   ).join("\n");
   return `<?xml version="1.0" encoding="UTF-8"?>
