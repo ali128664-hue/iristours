@@ -15,11 +15,31 @@ import { SITEMAP_GROUPS, SITE, type SitemapEntry } from "@/lib/sitemaps";
 // Refresh hourly so scheduled blog posts appear on their date
 export const revalidate = 3600;
 
+const pageTitle = "Sitemap: Every Page on Iris Tours";
+const description =
+  "Find every page on Iris Tours in one place: cars and rates, services, tours, 200 pickup areas and all rent a car and travel guides.";
+const canonical = `${SITE}/sitemap`;
+const socialImage = `${SITE}/blog/rent-a-car-lahore-fleet-lineup.jpg`;
+
 export const metadata: Metadata = {
-  title: "Sitemap: Every Page on Iris Tours",
-  description:
-    "Find every page on Iris Tours in one place: cars and rates, services, tours, 200 pickup areas and all rent a car and travel guides.",
-  alternates: { canonical: `${SITE}/sitemap` },
+  title: pageTitle,
+  description,
+  alternates: { canonical },
+  openGraph: {
+    title: pageTitle,
+    description,
+    url: canonical,
+    type: "website",
+    siteName: "Iris Tours",
+    locale: "en_PK",
+    images: [{ url: socialImage, alt: "Iris Tours car fleet in Lahore" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: pageTitle,
+    description,
+    images: [socialImage],
+  },
 };
 
 const path = (url: string) => url.replace(SITE, "") || "/";

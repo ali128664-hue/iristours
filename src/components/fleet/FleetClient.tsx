@@ -8,7 +8,7 @@
 
 "use client";
 
-import { useMemo, useState, Suspense } from "react";
+import { useEffect, useMemo, useState, Suspense } from "react";
 import { useSearchParams } from "next/navigation";
 import { Search, X } from "lucide-react";
 import clsx from "clsx";
@@ -32,17 +32,28 @@ const SORTS = ["Lowest price", "Highest price", "Most seats", "Newest"];
 const priceOf = (v: VehicleCardData) => v.rent?.local ?? v.rent?.daily ?? v.rent?.withDriver?.local ?? 0;
 
 export default function FleetClient({ initialData }: FleetClientProps) {
+  const [urlCategory, setUrlCategory] = useState("All");
+
   return (
-    <Suspense fallback={<div className="container mx-auto px-5 py-16 text-text-secondary">Loading cars...</div>}>
-      <FleetCategoryFromUrl initialData={initialData} />
-    </Suspense>
+    <>
+      {/* Suspend only the URL synchronization so the initial fleet is in the static HTML. */}
+      <Suspense fallback={null}>
+        <FleetCategoryFromUrl onCategoryChange={setUrlCategory} />
+      </Suspense>
+      <FleetClientContent key={urlCategory} initialData={initialData} initialCategory={urlCategory} />
+    </>
   );
 }
 
-function FleetCategoryFromUrl({ initialData }: FleetClientProps) {
+function FleetCategoryFromUrl({ onCategoryChange }: { onCategoryChange: (category: string) => void }) {
   const param = useSearchParams().get("category")?.toLowerCase();
-  const initialCategory = CATEGORIES.find((item) => item.value.toLowerCase() === param)?.value ?? "All";
-  return <FleetClientContent key={initialCategory} initialData={initialData} initialCategory={initialCategory} />;
+  const category = CATEGORIES.find((item) => item.value.toLowerCase() === param)?.value ?? "All";
+
+  useEffect(() => {
+    onCategoryChange(category);
+  }, [category, onCategoryChange]);
+
+  return null;
 }
 
 function FleetClientContent({ initialData, initialCategory }: FleetClientProps & { initialCategory: string }) {
