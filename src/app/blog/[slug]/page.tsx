@@ -48,24 +48,25 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!g) return {};
   const url = `${SITE_URL}/blog/${g.slug}`;
   const image = `${SITE_URL}${g.image}`;
+  const shareTitle = g.exactMetaTitle ? g.metaTitle : `${g.metaTitle} | Iris Tours`;
   return {
-    title: g.metaTitle,
+    title: g.exactMetaTitle ? { absolute: g.metaTitle } : g.metaTitle,
     description: g.description,
     keywords: g.keywords,
     alternates: { canonical: url },
     openGraph: {
-      title: `${g.metaTitle} | Iris Tours`,
+      title: shareTitle,
       description: g.description,
       url,
       siteName: "Iris Tours",
       type: "article",
       publishedTime: g.date,
       modifiedTime: g.updated || g.date,
-      images: [{ url: image, width: 1200, height: 630, alt: g.imageAlt }],
+      images: [{ url: image, ...(g.imageDimensions || { width: 1200, height: 630 }), alt: g.imageAlt }],
     },
     twitter: {
       card: "summary_large_image",
-      title: `${g.metaTitle} | Iris Tours`,
+      title: shareTitle,
       description: g.description,
       images: [image],
     },
@@ -133,7 +134,7 @@ export default async function GuidePage({ params }: Props) {
         intro={
           <span className="flex flex-wrap items-center gap-x-3 gap-y-1 text-sm md:text-base">
             <span className="rounded-full bg-white/15 px-3 py-1 font-semibold text-white">{g.category}</span>
-            <span>Updated {formatDate(g.updated || g.date)}</span>
+            <span>{g.updated ? "Updated" : "Published"} {formatDate(g.updated || g.date)}</span>
             <span aria-hidden="true">·</span>
             <span>{minutes} min read</span>
           </span>
@@ -144,8 +145,11 @@ export default async function GuidePage({ params }: Props) {
         <div className="grid gap-12 lg:grid-cols-12 lg:gap-14">
           {/* ─── Article ─────────────────────────────────────────────────── */}
           <article id="article" className="min-w-0 lg:col-span-8">
-            <figure className="relative mb-8 aspect-[16/9] overflow-hidden rounded-[1.6rem] bg-slate-200">
-              <Image src={g.image} alt={g.imageAlt} fill priority sizes="(max-width: 1024px) 100vw, 60vw" className="object-cover" />
+            <figure className="mb-8">
+              <div className="relative aspect-[16/9] overflow-hidden rounded-[1.6rem] bg-slate-200">
+                <Image src={g.image} alt={g.imageAlt} fill priority sizes="(max-width: 1024px) 100vw, 60vw" className="object-cover" />
+              </div>
+              {g.imageCaption && <figcaption className="mt-2.5 text-sm text-text-secondary">{g.imageCaption}</figcaption>}
             </figure>
 
             <div className="mb-8 flex flex-wrap items-center justify-between gap-4 border-b border-slate-200 pb-6">
@@ -155,7 +159,7 @@ export default async function GuidePage({ params }: Props) {
                 </span>
                 <span className="leading-tight">
                   <span className="block font-semibold text-text-primary">Iris Tours team</span>
-                  <span className="block text-sm text-text-secondary">Reviewed {formatDate(g.updated || g.date)}</span>
+                  <span className="block text-sm text-text-secondary">{g.updated ? "Reviewed" : "Published"} {formatDate(g.updated || g.date)}</span>
                 </span>
               </div>
               <ShareButtons url={url} title={g.title} />

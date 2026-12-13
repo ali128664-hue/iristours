@@ -27,6 +27,8 @@ export type Guide = {
   title: string;
   /** <title> tag — keep under ~60 characters; " | Iris Tours" is added automatically */
   metaTitle: string;
+  /** Keep the approved title verbatim instead of appending the site name. */
+  exactMetaTitle?: boolean;
   /** Meta description — 140–160 characters */
   description: string;
   /** Main keyword this page should rank for, then supporting keywords */
@@ -38,6 +40,10 @@ export type Guide = {
   updated?: string;
   image: string;
   imageAlt: string;
+  /** Optional visible cover credit or disclosure. */
+  imageCaption?: string;
+  /** Actual cover dimensions when they differ from the default share image. */
+  imageDimensions?: { width: number; height: number };
   /** Opening paragraph(s), shown before the first heading */
   intro: string;
   sections: GuideSection[];
