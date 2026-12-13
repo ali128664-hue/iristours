@@ -24,7 +24,7 @@ export default function BankDetailsSection() {
             href={`https://wa.me/${SECOND_PHONE.whatsapp}?text=${encodeURIComponent("Hi Iris Tours, I have made the payment. Here is the receipt screenshot.")}`}
             target="_blank"
             rel="noopener noreferrer"
-            className="mt-6 inline-flex items-center gap-2 rounded-full bg-[#25D366] px-6 py-3.5 font-semibold text-white hover:bg-[#1fb85a] transition-colors"
+            className="mt-6 inline-flex items-center gap-2 rounded-full bg-whatsapp px-6 py-3.5 font-semibold text-white hover:bg-whatsapp-strong transition-colors"
           >
             <FaWhatsapp size={19} />
             Send receipt on WhatsApp

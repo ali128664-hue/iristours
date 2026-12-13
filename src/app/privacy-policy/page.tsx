@@ -52,7 +52,7 @@ export default function PrivacyPolicyPage() {
           <ul className="list-disc pl-6 space-y-2 mb-6">
             <li><strong>Personal Details:</strong> Name, email address, phone number (e.g., via WhatsApp inquiries), and physical address.</li>
             <li><strong>Booking Information:</strong> Travel dates, pick-up/drop-off locations, flight details (for airport transfers), and specific vehicle preferences.</li>
-            <li><strong>Identification Documents:</strong> Copies of your CNIC, Passport, or Driver's License required for vehicle rental and verification purposes.</li>
+            <li><strong>Identification Documents:</strong> Copies of your CNIC, Passport, or Driver&apos;s License required for vehicle rental and verification purposes.</li>
             <li><strong>Usage Data:</strong> Information about how you navigate and use our website, collected through cookies and analytics tools.</li>
           </ul>
 
@@ -64,7 +64,7 @@ export default function PrivacyPolicyPage() {
             <li>To process your car rental bookings and provide the requested services (such as airport transfers, wedding cars, or tours).</li>
             <li>To communicate with you regarding your booking, updates, or customer support via WhatsApp, phone, or email.</li>
             <li>To verify your identity and ensure the security of our vehicles and chauffeurs.</li>
-            <li>To improve our website's functionality, user experience, and service offerings.</li>
+            <li>To improve our website&apos;s functionality, user experience, and service offerings.</li>
           </ul>
 
           <h2 className="text-2xl font-bold mt-10 mb-4">3. Data Sharing and Protection</h2>

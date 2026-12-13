@@ -77,7 +77,7 @@ export default function BlogPost() {
 
         <div className="article-body  prose-p:text-text-secondary prose-headings:text-text-primary max-w-none">
           <p className="text-lg leading-relaxed">
-            Lahore is a city that celebrates grandeur. From the bustling, high-end commercial avenues of Gulberg to the sprawling, manicured estates of DHA, the city's elite lifestyle demands transportation that matches its prestige. Whether you are hosting international corporate delegates or attending a high-profile wedding, a standard rental simply won't suffice.
+            Lahore is a city that celebrates grandeur. From the bustling, high-end commercial avenues of Gulberg to the sprawling, manicured estates of DHA, the city&apos;s elite lifestyle demands transportation that matches its prestige. Whether you are hosting international corporate delegates or attending a high-profile wedding, a standard rental simply won&apos;t suffice.
           </p>
           
           <p>
@@ -85,7 +85,7 @@ export default function BlogPost() {
           </p>
 
           <h2>What Defines a True VIP Car Rental Experience?</h2>
-          <p>Renting a premium vehicle isn't just about the badge on the hood; it is about the entire ecosystem of service that accompanies it. Our VIP car service is defined by:</p>
+          <p>Renting a premium vehicle isn&apos;t just about the badge on the hood; it is about the entire ecosystem of service that accompanies it. Our VIP car service is defined by:</p>
           <ul>
             <li><strong>Immaculate Fleet:</strong> Our luxury vehicles are maintained in absolute showroom condition. Pristine interiors, premium fragrance, and spotless exterior finish.</li>
             <li><strong>Discreet, Elite Chauffeurs:</strong> A luxury car requires a luxury driver. Our chauffeurs are highly trained in defensive driving, route optimization, and VIP etiquette.</li>
@@ -108,14 +108,14 @@ export default function BlogPost() {
           </ul>
 
           <h2>Conclusion</h2>
-          <p>Your transportation should be an extension of your personal or corporate brand. Don't settle for ordinary when extraordinary is just a phone call away. Experience the finest fleet in the city.</p>
+          <p>Your transportation should be an extension of your personal or corporate brand. Don&apos;t settle for ordinary when extraordinary is just a phone call away. Experience the finest fleet in the city.</p>
 
           <div className="mt-12 text-center p-8 bg-bg-secondary rounded-2xl border border-border-primary">
             <h3 className="text-2xl font-bold text-text-primary mb-3">Book Your Luxury Ride in Lahore</h3>
             <p className="text-text-secondary text-sm max-w-md mx-auto mb-6">Mercedes, Audi, Prado, and V8 available with uniformed chauffeurs.</p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
               <a href="https://wa.me/923154973906?text=Hi!%20I%20want%20to%20rent%20a%20luxury%20car%20in%20Lahore." target="_blank" rel="noopener noreferrer">
-                <Button variant="primary" className="px-8 py-3 bg-[#25D366] hover:bg-[#20ba59] text-white">Book on WhatsApp</Button>
+                <Button variant="primary" className="px-8 py-3 bg-whatsapp hover:bg-whatsapp-strong text-white">Book on WhatsApp</Button>
               </a>
               <Link href="/fleet?category=Luxury">
                 <Button variant="outline" className="px-8 py-3">View Luxury Fleet</Button>

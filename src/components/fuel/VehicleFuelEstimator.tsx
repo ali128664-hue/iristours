@@ -59,7 +59,7 @@ export default function VehicleFuelEstimator({ vehicleSlug, vehicleName, fuelTyp
           <span className="text-[10px] font-bold uppercase text-text-secondary block">
             Highway / Motorway
           </span>
-          <span className="text-lg font-black text-emerald-600">{eff.highway}</span>
+          <span className="text-lg font-black text-emerald-700">{eff.highway}</span>
           <span className="text-[10px] text-text-secondary block">km / L</span>
         </div>
 

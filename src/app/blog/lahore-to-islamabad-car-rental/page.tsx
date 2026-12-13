@@ -134,17 +134,17 @@ export default function BlogPost() {
           </div>
 
           <h2>Pricing Guidance and Considerations</h2>
-          <p>When you book a <Link href="/services/corporate-rentals" className="text-accent-primary hover:underline">Lahore car rental with driver</Link> through Iris Tours for an outstation trip, our transparent pricing includes the vehicle, chauffeur's allowance, and round-the-clock roadside support.</p>
+          <p>When you book a <Link href="/services/corporate-rentals" className="text-accent-primary hover:underline">Lahore car rental with driver</Link> through Iris Tours for an outstation trip, our transparent pricing includes the vehicle, chauffeur&apos;s allowance, and round-the-clock roadside support.</p>
 
           <h2>Conclusion</h2>
-          <p>The journey from Lahore to Islamabad shouldn't be a chore. Choose a professional car rental service to guarantee punctuality, safety, and absolute comfort. Browse <Link href="/fleet" className="text-accent-primary hover:underline">our fleet options</Link> and reserve your vehicle today.</p>
+          <p>The journey from Lahore to Islamabad shouldn&apos;t be a chore. Choose a professional car rental service to guarantee punctuality, safety, and absolute comfort. Browse <Link href="/fleet" className="text-accent-primary hover:underline">our fleet options</Link> and reserve your vehicle today.</p>
 
           <div className="mt-12 text-center p-8 bg-bg-secondary rounded-2xl border border-border-primary">
             <h3 className="text-2xl font-bold text-text-primary mb-3">Book Your Lahore to Islamabad Car</h3>
             <p className="text-text-secondary text-sm max-w-md mx-auto mb-6">Available 24/7 with doorstep pickup anywhere in Lahore.</p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
               <a href="https://wa.me/923154973906?text=Hi!%20I%20want%20to%20book%20a%20car%20from%20Lahore%20to%20Islamabad." target="_blank" rel="noopener noreferrer">
-                <Button variant="primary" className="px-8 py-3 bg-[#25D366] hover:bg-[#20ba59] text-white">Book via WhatsApp</Button>
+                <Button variant="primary" className="px-8 py-3 bg-whatsapp hover:bg-whatsapp-strong text-white">Book via WhatsApp</Button>
               </a>
               <Link href="/fleet">
                 <Button variant="outline" className="px-8 py-3">Explore Fleet</Button>

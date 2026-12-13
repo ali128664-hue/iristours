@@ -207,7 +207,7 @@ We reply with what's available and a quote. See [how to book on WhatsApp](/blog/
 2. **Reach early**: aim to be in Murree before midday on weekends.
 3. **Stay a night** so you're not driving down with everyone at sunset.
 4. **Book a hotel with parking**; Mall Road parking fills fast.
-5. **Check traffic and alerts** from Murree police and the [Met Office](https://www.pmd.gov.pk/en/) before leaving Islamabad.
+5. **Check traffic and alerts** from Murree police and the [Met Office](https://weather.gov.pk/) before leaving Islamabad.
 6. **Carry food, water and blankets** in case of delays.
 7. **Use an experienced driver** who knows the side roads and won't take risks.
 8. **Try the quieter Galiyat**: [Nathia Gali and Ayubia](/blog/lahore-to-nathia-gali-ayubia).`,

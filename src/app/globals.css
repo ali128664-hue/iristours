@@ -15,8 +15,10 @@
   --background-card: rgba(255, 255, 255, 0.94);
   --glass-surface: rgba(255, 255, 255, 0.86);
 
-  --accent-primary: #D97706;
-  --accent-secondary: #B45309;
+  --accent-primary: #A84B08;
+  --accent-secondary: #78350F;
+  --whatsapp: #08763E;
+  --whatsapp-strong: #065F32;
   --brand-orange: #F7931E;
   --brand-ink: #0B1324;
   --brand-navy: #14203A;
@@ -38,6 +40,8 @@
 
   --color-accent-primary: var(--accent-primary);
   --color-accent-secondary: var(--accent-secondary);
+  --color-whatsapp: var(--whatsapp);
+  --color-whatsapp-strong: var(--whatsapp-strong);
   --color-brand-orange: var(--brand-orange);
   --color-brand-ink: var(--brand-ink);
   --color-brand-navy: var(--brand-navy);

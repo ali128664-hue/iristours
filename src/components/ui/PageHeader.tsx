@@ -106,7 +106,7 @@ export function HeaderButtons({ whatsappHref, phoneHref, phoneLabel }: { whatsap
         href={whatsappHref}
         target="_blank"
         rel="noopener noreferrer"
-        className="inline-flex items-center justify-center gap-2 rounded-full bg-[#25D366] hover:bg-[#1fb85a] px-7 py-3.5 font-semibold text-white transition-colors"
+        className="inline-flex items-center justify-center gap-2 rounded-full bg-whatsapp hover:bg-whatsapp-strong px-7 py-3.5 font-semibold text-white transition-colors"
       >
         <FaWhatsapp size={19} aria-hidden="true" />
         Book on WhatsApp

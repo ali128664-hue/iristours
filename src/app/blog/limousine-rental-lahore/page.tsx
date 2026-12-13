@@ -85,7 +85,7 @@ export default function BlogPost() {
           </p>
 
           <h2>Why Hire a Limousine for Your Wedding?</h2>
-          <p>The query for a <strong>hire of limousine</strong> spikes heavily during Lahore's winter wedding season. Here is why couples and planners consistently choose this premium vehicle:</p>
+          <p>The query for a <strong>hire of limousine</strong> spikes heavily during Lahore&apos;s winter wedding season. Here is why couples and planners consistently choose this premium vehicle:</p>
           <ul>
             <li><strong>The Ultimate Photo Op:</strong> A beautifully decorated white or black limo provides a stunning backdrop for wedding photography.</li>
             <li><strong>Bridal Comfort:</strong> Voluminous wedding dresses require space. The massive interior of a limo ensures the bride and groom can sit comfortably without wrinkling their attire.</li>
@@ -111,7 +111,7 @@ export default function BlogPost() {
             <p className="text-text-secondary text-sm max-w-md mx-auto mb-6">Floral decoration and uniformed chauffeur included.</p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
               <a href="https://wa.me/923154973906?text=Hi!%20I%20want%20to%20inquire%20about%20renting%20a%20Limousine%20in%20Lahore." target="_blank" rel="noopener noreferrer">
-                <Button variant="primary" className="px-8 py-3 bg-[#25D366] hover:bg-[#20ba59] text-white">Inquire on WhatsApp</Button>
+                <Button variant="primary" className="px-8 py-3 bg-whatsapp hover:bg-whatsapp-strong text-white">Inquire on WhatsApp</Button>
               </a>
               <Link href="/services/wedding-cars">
                 <Button variant="outline" className="px-8 py-3">View Wedding Packages</Button>

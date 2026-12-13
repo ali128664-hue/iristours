@@ -97,7 +97,7 @@ export default function BlogPost() {
             Past Islamabad, the terrain changed. The highways narrowed into steep, winding tracks wrapping around the mountains towards Naran and Kaghan. This is where the <strong>Toyota Fortuner for rent</strong> truly proved its worth.
           </p>
           <p>
-            Our chauffeur navigated the sharp hairpin turns and uneven gravel patches with absolute expertise. While other smaller cars struggled and overheated on the inclines, our 4x4 SUV didn't even break a sweat. Looking out the window at the lush green valleys and roaring rivers, we felt completely safe and immensely comfortable.
+            Our chauffeur navigated the sharp hairpin turns and uneven gravel patches with absolute expertise. While other smaller cars struggled and overheated on the inclines, our 4x4 SUV didn&apos;t even break a sweat. Looking out the window at the lush green valleys and roaring rivers, we felt completely safe and immensely comfortable.
           </p>
 
           <h2>The Ultimate Travel Hack in Pakistan</h2>
@@ -118,7 +118,7 @@ export default function BlogPost() {
             <p className="text-text-secondary text-sm max-w-md mx-auto mb-6">4x4 Prado, Fortuner, and V8 with expert mountain drivers.</p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
               <a href="https://wa.me/923154973906?text=Hi!%20I%20want%20to%20rent%20an%20SUV%20for%20a%20Northern%20Pakistan%20tour." target="_blank" rel="noopener noreferrer">
-                <Button variant="primary" className="px-8 py-3 bg-[#25D366] hover:bg-[#20ba59] text-white">Book on WhatsApp</Button>
+                <Button variant="primary" className="px-8 py-3 bg-whatsapp hover:bg-whatsapp-strong text-white">Book on WhatsApp</Button>
               </a>
               <Link href="/tours">
                 <Button variant="outline" className="px-8 py-3">View Tour Packages</Button>

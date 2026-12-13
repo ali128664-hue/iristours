@@ -19,6 +19,7 @@
 import { NextResponse } from "next/server";
 import fleetData from "@/data/fleet.json";
 import { getPostCards } from "@/data/guides";
+import { ADDRESS } from "@/lib/site";
 
 // Refresh hourly so scheduled blog posts appear on their date
 export const revalidate = 3600;
@@ -29,10 +30,10 @@ export async function GET() {
   const baseUrl = "https://iristours.net";
 
   // Automatically generate a list of all vehicles with prices from fleet.json
-  const fleetList = (fleetData as any[])
+  const fleetList = fleetData
     .map(
-      (v: any) =>
-        `- [${v.name}](${baseUrl}/fleet/${v.slug}) — ${v.brand} ${v.category}, ${v.seats} seats, PKR ${(v.rent?.daily || v.rent?.local || v.rent?.withDriver?.local || 0).toLocaleString()}/day`
+      (v) =>
+        `- [${v.name}](${baseUrl}/fleet/${v.slug}) — ${v.brand} ${v.category}, ${v.seats} seats, PKR ${(v.rent?.daily || v.rent?.local || 0).toLocaleString()}/day`
     )
     .join("\n");
 
@@ -47,7 +48,7 @@ export async function GET() {
 ## Company Information
 - **Name:** Iris Tours
 - **Service:** Rent a Car, Chauffeur Service, Airport Transfers
-- **Location:** DHA Phase 5, Lahore, Pakistan
+- **Location:** ${ADDRESS.lahore}, Pakistan
 - **Phone / WhatsApp:** +92-315-497-3906
 - **Website:** ${baseUrl}
 - **Google Maps:** https://maps.app.goo.gl/3M34CsuyqWTeb7oc8
@@ -71,7 +72,7 @@ Each vehicle has its own dedicated page at ${baseUrl}/fleet/[slug] with:
 - Detailed pricing (daily, weekly, monthly, with/without driver)
 - Rental policies
 - WhatsApp booking button
-- Schema.org Product markup
+- Schema.org Service markup
 
 ## Key Cities Served
 Lahore, DHA, Gulberg, Model Town, Johar Town, Bahria Town, Islamabad, Rawalpindi, Murree, Gujranwala, Faisalabad, Multan, Sialkot

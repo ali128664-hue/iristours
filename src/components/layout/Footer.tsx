@@ -97,7 +97,7 @@ export default function Footer() {
               href={whatsappLink("Hi Iris Tours! I need a car.")}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2 rounded-full bg-[#25D366] hover:bg-[#1fb85a] px-6 py-3.5 font-semibold text-white transition-colors"
+              className="inline-flex items-center justify-center gap-2 rounded-full bg-whatsapp hover:bg-whatsapp-strong px-6 py-3.5 font-semibold text-white transition-colors"
             >
               <FaWhatsapp size={19} />
               WhatsApp us
@@ -192,7 +192,7 @@ export default function Footer() {
           <p>&copy; {new Date().getFullYear()} Iris Tours &amp; Rental Car Services. All rights reserved.</p>
           <p>
             Designed and developed by{" "}
-            <a href="https://hussainxsolution.com/" target="_blank" rel="noopener noreferrer" className="text-white/70 hover:text-white">
+            <a href="https://hussainxsolution.com/" target="_blank" rel="noopener noreferrer" className="text-white/70 underline underline-offset-4 hover:text-white">
               Hussain X Solution
             </a>
           </p>

@@ -52,9 +52,9 @@
       "description": "Looking for a Toyota Yaris on rent in Lahore or Islamabad? Iris Tours offers immaculate condition Toyota economys with professional chauffeurs. Book your ride today!"
     },
     "policies": {
-      "fuelPolicy": "Full tank diya jayega, full tank wapis karein.",
-      "mileagePolicy": "City unlimited. Inter-city mein 300km/day included.",
-      "outstationPolicy": "Available for outstation. Driver expenses client ki zimmedari.",
+      "fuelPolicy": "The vehicle is provided with a full tank. Please return it with a full tank.",
+      "mileagePolicy": "Unlimited city mileage. Intercity trips include 300 km per day.",
+      "outstationPolicy": "Available for out-of-town trips. The customer covers the driver's expenses.",
       "airportPickup": true,
       "weddingAvailable": false,
       "corporateAvailable": true
@@ -119,9 +119,9 @@
       "description": "Looking for a Toyota Corolla Altis 1.6 on rent in Lahore or Islamabad? Iris Tours offers immaculate condition Toyota sedans with professional chauffeurs. Book your ride today!"
     },
     "policies": {
-      "fuelPolicy": "Full tank diya jayega, full tank wapis karein.",
-      "mileagePolicy": "City mein unlimited. Inter-city 350km/day included.",
-      "outstationPolicy": "Northern tours ke liye available. Driver ka roz ka kharch (PKR 700-1000) client dega.",
+      "fuelPolicy": "The vehicle is provided with a full tank. Please return it with a full tank.",
+      "mileagePolicy": "Unlimited city mileage. Intercity trips include 350 km per day.",
+      "outstationPolicy": "Available for northern tours. The customer pays PKR 700 to 1,000 per day for the driver's expenses.",
       "airportPickup": true,
       "weddingAvailable": true,
       "corporateAvailable": true
@@ -188,9 +188,9 @@
       "description": "Looking for a Toyota Corolla Grande 1.8 on rent in Lahore or Islamabad? Iris Tours offers immaculate condition luxury sedans with professional chauffeurs. Book your ride today!"
     },
     "policies": {
-      "fuelPolicy": "Full tank diya jayega, full tank wapis karein.",
-      "mileagePolicy": "City unlimited. Inter-city mein 300km/day included.",
-      "outstationPolicy": "Available for outstation. Driver expenses client ki zimmedari.",
+      "fuelPolicy": "The vehicle is provided with a full tank. Please return it with a full tank.",
+      "mileagePolicy": "Unlimited city mileage. Intercity trips include 300 km per day.",
+      "outstationPolicy": "Available for out-of-town trips. The customer covers the driver's expenses.",
       "airportPickup": true,
       "weddingAvailable": true,
       "corporateAvailable": true
@@ -264,9 +264,9 @@
       "description": "Looking for a Honda Civic on rent in Lahore or Islamabad? Iris Tours offers immaculate condition Honda sedans with professional chauffeurs. Book your ride today!"
     },
     "policies": {
-      "fuelPolicy": "Full tank diya jayega, full tank wapis karein.",
-      "mileagePolicy": "City mein unlimited. Inter-city 350km/day included.",
-      "outstationPolicy": "Available for outstation trips. Driver ka khana aur stay client dega.",
+      "fuelPolicy": "The vehicle is provided with a full tank. Please return it with a full tank.",
+      "mileagePolicy": "Unlimited city mileage. Intercity trips include 350 km per day.",
+      "outstationPolicy": "Available for out-of-town trips. The customer covers the driver's meals and accommodation.",
       "airportPickup": true,
       "weddingAvailable": true,
       "corporateAvailable": true
@@ -331,9 +331,9 @@
       "description": "Looking for a Honda BR-V on rent in Lahore or Islamabad? Iris Tours offers immaculate condition Honda suvs with professional chauffeurs. Book your ride today!"
     },
     "policies": {
-      "fuelPolicy": "Full tank diya jayega, full tank wapis karein.",
-      "mileagePolicy": "City mein unlimited. Inter-city mein 300km/day.",
-      "outstationPolicy": "Family tours ke liye perfect. Driver ka per-day allowance PKR 800 client dega.",
+      "fuelPolicy": "The vehicle is provided with a full tank. Please return it with a full tank.",
+      "mileagePolicy": "Unlimited city mileage. Intercity allowance is 300 km per day.",
+      "outstationPolicy": "Suitable for family tours. The customer pays the driver's daily allowance of PKR 800.",
       "airportPickup": true,
       "weddingAvailable": false,
       "corporateAvailable": true
@@ -400,9 +400,9 @@
       "description": "Looking for a MG HS on rent in Lahore or Islamabad? Iris Tours offers immaculate condition MG suvs with professional chauffeurs. Book your ride today!"
     },
     "policies": {
-      "fuelPolicy": "Full tank diya jayega, full tank wapis karein.",
+      "fuelPolicy": "The vehicle is provided with a full tank. Please return it with a full tank.",
       "mileagePolicy": "City unlimited. Inter-city 300km/day.",
-      "outstationPolicy": "Northern tours ke liye available. Driver per-day allowance PKR 1000.",
+      "outstationPolicy": "Available for northern tours. The driver's daily allowance is PKR 1,000.",
       "airportPickup": true,
       "weddingAvailable": true,
       "corporateAvailable": true
@@ -536,9 +536,9 @@
       "description": "Looking for a Kia Sportage on rent in Lahore or Islamabad? Iris Tours offers immaculate condition Kia suvs with professional chauffeurs. Book your ride today!"
     },
     "policies": {
-      "fuelPolicy": "Full tank diya jayega, full tank wapis karein.",
+      "fuelPolicy": "The vehicle is provided with a full tank. Please return it with a full tank.",
       "mileagePolicy": "City unlimited. Inter-city 300km/day included.",
-      "outstationPolicy": "Available for northern tours. Driver ka khana aur raat ka accommodation client dega.",
+      "outstationPolicy": "Available for northern tours. The customer covers the driver's meals and overnight accommodation.",
       "airportPickup": true,
       "weddingAvailable": true,
       "corporateAvailable": true
@@ -605,9 +605,9 @@
       "description": "Looking for a Toyota Land Cruiser Prado on rent in Lahore or Islamabad? Iris Tours offers immaculate condition Toyota suvs with professional chauffeurs. Book your ride today!"
     },
     "policies": {
-      "fuelPolicy": "Full tank diya jayega, full tank wapis karein. Diesel fuel.",
+      "fuelPolicy": "The vehicle is provided with a full tank of diesel. Please return it with a full tank.",
       "mileagePolicy": "City unlimited. Inter-city 300km/day included.",
-      "outstationPolicy": "Naran, Hunza, Skardu tours ke liye perfect. Driver per-day allowance PKR 1500-2000 client dega.",
+      "outstationPolicy": "Suitable for tours to Naran, Hunza and Skardu. The customer pays the driver's daily allowance of PKR 1,500 to 2,000.",
       "airportPickup": true,
       "weddingAvailable": true,
       "corporateAvailable": true
@@ -674,9 +674,9 @@
       "description": "Looking for a Toyota Fortuner on rent in Lahore or Islamabad? Iris Tours offers immaculate condition Toyota suvs with professional chauffeurs. Book your ride today!"
     },
     "policies": {
-      "fuelPolicy": "Full tank diya jayega, full tank wapis karein.",
+      "fuelPolicy": "The vehicle is provided with a full tank. Please return it with a full tank.",
       "mileagePolicy": "City unlimited. Inter-city 350km/day included.",
-      "outstationPolicy": "Northern tours ke liye available. Driver ka per-day allowance PKR 1500 client dega. Accommodation bhi client ki zimmedari.",
+      "outstationPolicy": "Available for northern tours. The customer covers the driver's PKR 1,500 daily allowance and accommodation.",
       "airportPickup": true,
       "weddingAvailable": true,
       "corporateAvailable": true
@@ -744,9 +744,9 @@
       "description": "Looking for a Toyota Land Cruiser V8 on rent in Lahore or Islamabad? Iris Tours offers immaculate condition Toyota suvs with professional chauffeurs. Book your ride today!"
     },
     "policies": {
-      "fuelPolicy": "Full tank diya jayega, full tank wapis karein. Diesel/Petrol.",
+      "fuelPolicy": "The vehicle is provided with a full tank of diesel or petrol, depending on the vehicle. Please return it with a full tank.",
       "mileagePolicy": "City unlimited. Inter-city charges extra.",
-      "outstationPolicy": "VIP tours ke liye. Driver per-day allowance PKR 2000+ client dega.",
+      "outstationPolicy": "Available for VIP tours. The customer pays the driver's daily allowance, starting at PKR 2,000.",
       "airportPickup": true,
       "weddingAvailable": true,
       "corporateAvailable": true
@@ -812,9 +812,9 @@
       "description": "Looking for a Toyota Hiace Grand Cabin on rent in Lahore or Islamabad? Iris Tours offers immaculate condition Toyota vans with professional chauffeurs. Book your ride today!"
     },
     "policies": {
-      "fuelPolicy": "Diesel full tank diya jayega, full tank wapis karein.",
+      "fuelPolicy": "The vehicle is provided with a full tank of diesel. Please return it with a full tank.",
       "mileagePolicy": "City unlimited. Inter-city 350km/day included.",
-      "outstationPolicy": "Northern tours, Naran/Hunza groups ke liye ideal. Driver ka allowance PKR 1500 aur accommodation client dega.",
+      "outstationPolicy": "Suitable for northern group tours to Naran and Hunza. The customer covers the driver's PKR 1,500 allowance and accommodation.",
       "airportPickup": true,
       "weddingAvailable": true,
       "corporateAvailable": true
@@ -880,7 +880,7 @@
     "policies": {
       "fuelPolicy": "Full diesel tank. Return full tank.",
       "mileagePolicy": "City unlimited. Inter-city negotiable.",
-      "outstationPolicy": "Group northern tours ke liye. Driver allowance PKR 2000/day client dega.",
+      "outstationPolicy": "Available for northern group tours. The customer pays the driver's daily allowance of PKR 2,000.",
       "airportPickup": true,
       "weddingAvailable": true,
       "corporateAvailable": true
@@ -947,7 +947,7 @@
     "policies": {
       "fuelPolicy": "Premium fuel full tank. Return full tank.",
       "mileagePolicy": "City 200km/day. Extra charged.",
-      "outstationPolicy": "On special request. Driver full allowance client dega.",
+      "outstationPolicy": "Available by special request. The customer pays the driver's full allowance.",
       "airportPickup": true,
       "weddingAvailable": true,
       "corporateAvailable": true
@@ -1014,7 +1014,7 @@
     "policies": {
       "fuelPolicy": "Premium fuel full tank. Return full tank.",
       "mileagePolicy": "City 150km/day. Extra charged.",
-      "outstationPolicy": "On special request. Full driver allowance client ka.",
+      "outstationPolicy": "Available by special request. The customer pays the driver's full allowance.",
       "airportPickup": true,
       "weddingAvailable": true,
       "corporateAvailable": true
@@ -1081,7 +1081,7 @@
     "policies": {
       "fuelPolicy": "Premium fuel. Return full tank.",
       "mileagePolicy": "City 100km/day. Extra charged.",
-      "outstationPolicy": "On special request. All expenses client dega.",
+      "outstationPolicy": "Available by special request. The customer covers all expenses.",
       "airportPickup": true,
       "weddingAvailable": true,
       "corporateAvailable": true

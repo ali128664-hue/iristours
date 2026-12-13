@@ -111,7 +111,7 @@ When the motorway is closed, traffic is diverted to the GT Road or national high
       {
         h: "How to check before you leave",
         body: `- **Call 130**, the Motorway Police helpline, for live road status.
-- **Check the weather forecast** from the [Pakistan Meteorological Department](https://www.pmd.gov.pk/en/).
+- **Check the weather forecast** from the [Pakistan Meteorological Department](https://weather.gov.pk/).
 - **Check air quality** on [IQAir's Lahore page](https://www.iqair.com/pakistan/punjab/lahore) if you have children or elders travelling.
 - **Ask us:** our drivers share road updates in their WhatsApp groups every morning.`,
       },
@@ -179,7 +179,7 @@ Allow **6.5 to 8 hours** door to door, more on snow days when traffic queues bui
         body: `In heavy snowfall, the authorities sometimes stop tourist entry to Murree to prevent traffic jams on icy roads. This happened in January 2026, when Murree received more than a foot of snow and entry was suspended for a few days before roads reopened.
 
 Before you leave:
-- Check the [Pakistan Meteorological Department](https://www.pmd.gov.pk/en/) forecast.
+- Check the [Pakistan Meteorological Department](https://weather.gov.pk/) forecast.
 - Follow official announcements from the Murree and Rawalpindi administrations.
 - Call the Motorway Police on **130** for the M-2 status, which can also be affected by fog in the morning. See our [fog guide](/blog/lahore-smog-fog-travel-guide).`,
       },
@@ -249,7 +249,7 @@ The total journey is usually **10 to 12 hours** of driving. Most families break 
 - **October to November:** cold, quiet and beautiful, but snow can arrive early. In 2026 Babusar Top saw its first snow in early September.
 - **December to April:** snow usually blocks the road beyond Naran, and Naran itself is often cut off. Balakot and Shogran stay more accessible.
 
-Always check current advisories before a winter trip; the [Pakistan Meteorological Department](https://www.pmd.gov.pk/en/) issues snowfall warnings for Naran and Kaghan.
+Always check current advisories before a winter trip; the [Pakistan Meteorological Department](https://weather.gov.pk/) issues snowfall warnings for Naran and Kaghan.
 
 ::stats 10–12 h = Driving from Lahore | ~13,700 ft = Babusar Top | June–Sept = Full valley open | Dec–Apr = Snow closures`,
       },

@@ -5,14 +5,14 @@
  * checks the required fields, then opens WhatsApp with a ready-made message.
  *
  * HOW TO CHANGE:
- *  - WhatsApp number → PHONE_NUMBER below (country code + number, no spaces)
+ *  - WhatsApp number → src/lib/site.ts
  *  - WhatsApp message template → the `message` string in handleSubmit
  *  - Form fields → the <Field> blocks inside the form
  */
 
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useState, useSyncExternalStore } from "react";
 import { createPortal } from "react-dom";
 import { motion, AnimatePresence } from "framer-motion";
 import { X, Calendar, MapPin, Users, MessageSquare } from "lucide-react";
@@ -20,7 +20,12 @@ import { FaWhatsapp } from "react-icons/fa";
 import { useCurrency } from "@/context/CurrencyContext";
 import { convertAndFormatPrice } from "@/utils/currency";
 
-const PHONE_NUMBER = "923154973906";
+import { whatsappLink } from "@/lib/site";
+import { lahoreBookingDate, useSuggestedMinimumBookingDate } from "@/lib/bookingDates";
+
+const subscribeMounted = () => () => {};
+const mountedOnClient = () => true;
+const mountedOnServer = () => false;
 
 interface BookingPopupProps {
   isOpen: boolean;
@@ -46,13 +51,6 @@ type FormErrors = Partial<Record<keyof FormState, string>>;
 
 const inputClass =
   "w-full bg-bg-primary border border-border-primary rounded-xl px-4 py-3 text-text-primary placeholder:text-slate-400 focus:border-accent-primary focus:outline-none transition-colors";
-
-function todayISO(): string {
-  const d = new Date();
-  const month = String(d.getMonth() + 1).padStart(2, "0");
-  const day = String(d.getDate()).padStart(2, "0");
-  return `${d.getFullYear()}-${month}-${day}`;
-}
 
 function Field({
   label,
@@ -87,12 +85,8 @@ export default function WhatsAppBookingPopup({ isOpen, onClose, productName, cat
   const [formData, setFormData] = useState<FormState>(emptyForm);
   const [errors, setErrors] = useState<FormErrors>({});
   const { currency } = useCurrency();
-  const today = useMemo(() => todayISO(), []);
-  const [mounted, setMounted] = useState(false);
-
-  useEffect(() => {
-    setMounted(true);
-  }, []);
+  const today = useSuggestedMinimumBookingDate();
+  const mounted = useSyncExternalStore(subscribeMounted, mountedOnClient, mountedOnServer);
 
   // Rental days are worked out from the two dates (same-day return = 1 day)
   const rentalDays = useMemo(() => {
@@ -129,7 +123,7 @@ export default function WhatsAppBookingPopup({ isOpen, onClose, productName, cat
     if (!formData.name.trim()) next.name = "Please enter your name.";
     if (formData.phone.replace(/\D/g, "").length < 10) next.phone = "Enter a phone number we can reach you on.";
     if (!formData.pickupDate) next.pickupDate = "Choose a pickup date.";
-    if (formData.pickupDate && formData.pickupDate < today) next.pickupDate = "Pickup date cannot be in the past.";
+    if (formData.pickupDate && formData.pickupDate < lahoreBookingDate()) next.pickupDate = "Pickup date cannot be in the past.";
     if (formData.returnDate && formData.pickupDate && formData.returnDate < formData.pickupDate) {
       next.returnDate = "Return date must be on or after the pickup date.";
     }
@@ -169,7 +163,7 @@ export default function WhatsAppBookingPopup({ isOpen, onClose, productName, cat
     ].filter((line): line is string => line !== null);
 
     const message = lines.join("\n");
-    window.open(`https://wa.me/${PHONE_NUMBER}?text=${encodeURIComponent(message)}`, "_blank");
+    window.open(whatsappLink(message), "_blank", "noopener,noreferrer");
     setFormData(emptyForm);
     setErrors({});
     onClose();
@@ -284,7 +278,7 @@ export default function WhatsAppBookingPopup({ isOpen, onClose, productName, cat
               </button>
               <button
                 type="submit"
-                className="inline-flex items-center justify-center gap-2 px-7 py-3 rounded-full bg-[#25D366] hover:bg-[#1fb85a] text-white font-semibold transition-colors"
+                className="inline-flex items-center justify-center gap-2 px-7 py-3 rounded-full bg-whatsapp hover:bg-whatsapp-strong text-white font-semibold transition-colors"
               >
                 <FaWhatsapp size={18} />
                 Send on WhatsApp

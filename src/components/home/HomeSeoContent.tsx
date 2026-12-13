@@ -96,6 +96,9 @@ export default function HomeSeoContent() {
               driver tracks your flight and waits at arrivals. Companies use the same service for daily staff transport
               through <Link href="/services/corporate-rentals">corporate rentals</Link>.
             </p>
+            <p>
+              Read our <Link href="/blog/rent-a-car-in-lahore">guide to renting a car in Lahore</Link> to compare vehicle types and plan a booking.
+            </p>
           </div>
         </div>
 

@@ -305,7 +305,7 @@ See [Lahore to Naran Kaghan](/blog/lahore-to-naran-kaghan-by-car) and [Lahore to
       },
       {
         h: "Best season",
-        body: `**June to September.** Outside these months, snow and cold make the meadow hard to reach and stay in. Read the [Pakistan Meteorological Department](https://www.pmd.gov.pk/en/) forecast before you go.
+        body: `**June to September.** Outside these months, snow and cold make the meadow hard to reach and stay in. Read the [Pakistan Meteorological Department](https://weather.gov.pk/) forecast before you go.
 
 ::stats June–Sept = Season | ~3,300 m = Altitude | 2–3 h = Hike | 8,126 m = Nanga Parbat`,
       },

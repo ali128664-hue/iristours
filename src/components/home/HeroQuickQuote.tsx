@@ -97,7 +97,7 @@ Travel date:\nDestination:\nPlease confirm availability, total charges and booki
 
         <button
           type="submit"
-          className="w-full flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-gradient-to-r from-[#25D366] to-[#128C7E] text-white font-extrabold text-xs uppercase tracking-wider hover:brightness-105 active:scale-[0.99] transition-all shadow-md shadow-green-500/20"
+          className="w-full flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-gradient-to-r from-whatsapp to-whatsapp-strong text-white font-extrabold text-xs uppercase tracking-wider hover:brightness-105 active:scale-[0.99] transition-all shadow-md shadow-green-500/20"
         >
           <FaWhatsapp size={16} />
           <span>Get Instant WhatsApp Quote &amp; Availability</span>

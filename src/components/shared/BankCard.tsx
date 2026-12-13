@@ -29,20 +29,21 @@ function CopyRow({ label, value }: { label: string; value: string }) {
     }
   };
   return (
-    <div className="flex items-center justify-between gap-3 py-3.5">
-      <div className="min-w-0">
-        <dt className="text-sm text-slate-500">{label}</dt>
-        <dd className="truncate font-mono text-[15px] font-semibold text-text-primary">{value}</dd>
-      </div>
-      <button
-        type="button"
-        onClick={copy}
-        aria-label={`Copy ${label}`}
-        className="flex flex-shrink-0 items-center gap-1.5 rounded-full border border-border-primary px-3.5 py-2 text-sm font-semibold text-text-primary hover:border-slate-400 transition-colors"
-      >
-        {copied ? <Check size={15} className="text-emerald-600" /> : <Copy size={15} />}
-        {copied ? "Copied" : "Copy"}
-      </button>
+    <div className="relative py-3.5 pr-24">
+      <dt className="text-sm text-slate-500">{label}</dt>
+      <dd>
+        <span className="block break-all font-mono text-[13px] font-semibold text-text-primary sm:text-[15px]">{value}</span>
+        <button
+          type="button"
+          onClick={copy}
+          aria-label={`Copy ${label}`}
+          className="absolute right-0 top-1/2 flex -translate-y-1/2 items-center gap-1.5 rounded-full border border-border-primary px-3.5 py-2 text-sm font-semibold text-text-primary hover:border-slate-400 transition-colors"
+        >
+          {copied ? <Check size={15} className="text-emerald-700" aria-hidden="true" /> : <Copy size={15} aria-hidden="true" />}
+          {copied ? "Copied" : "Copy"}
+        </button>
+        <span className="sr-only" role="status">{copied ? `${label} copied` : ""}</span>
+      </dd>
     </div>
   );
 }

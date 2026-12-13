@@ -107,14 +107,14 @@ export default function BlogPost() {
           </ul>
 
           <h2>Conclusion</h2>
-          <p>Don't let transportation logistics ruin your group event. Keep your family or team together, safe, and comfortable from departure to arrival. Explore our <Link href="/fleet?category=Van" className="text-accent-primary hover:underline">fleet of high-capacity vehicles</Link> and let our booking team help you select the perfect van.</p>
+          <p>Don&apos;t let transportation logistics ruin your group event. Keep your family or team together, safe, and comfortable from departure to arrival. Explore our <Link href="/fleet?category=Van" className="text-accent-primary hover:underline">fleet of high-capacity vehicles</Link> and let our booking team help you select the perfect van.</p>
 
           <div className="mt-12 text-center p-8 bg-bg-secondary rounded-2xl border border-border-primary">
             <h3 className="text-2xl font-bold text-text-primary mb-3">Book a Hiace or Grand Cabin</h3>
             <p className="text-text-secondary text-sm max-w-md mx-auto mb-6">Experienced highway chauffeurs for Northern trips and family tours.</p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
               <a href="https://wa.me/923154973906?text=Hi!%20I%20want%20to%20rent%20a%20Toyota%20Grand%20Cabin%20/%20Hiace%20in%20Lahore." target="_blank" rel="noopener noreferrer">
-                <Button variant="primary" className="px-8 py-3 bg-[#25D366] hover:bg-[#20ba59] text-white">Book on WhatsApp</Button>
+                <Button variant="primary" className="px-8 py-3 bg-whatsapp hover:bg-whatsapp-strong text-white">Book on WhatsApp</Button>
               </a>
               <Link href="/fleet?category=Van">
                 <Button variant="outline" className="px-8 py-3">View Van Fleet</Button>

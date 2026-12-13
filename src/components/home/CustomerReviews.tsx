@@ -4,7 +4,7 @@
  * HOW TO CHANGE:
  *  - Overall rating / review count / Maps links → constants below
  *  - Reviews → the `reviews` list. Copy them word-for-word from your
- *    Google Business Profile so they always match what Google shows.
+ *    Google Business Profile. Label excerpts that are translated.
  */
 
 import { Star } from "lucide-react";
@@ -33,8 +33,9 @@ const reviews = [
     color: "#EA4335",
     rating: 5,
     timeAgo: "2 weeks ago",
+    translatedFrom: "Roman Urdu",
     content:
-      "Iris Tours ne hamare wedding mein Prado book ki thi. Car bilkul time per aayi, decorated bhi thi, aur driver bhi bahut professional tha. Best rent a car service in Lahore DHA!",
+      "We booked a Prado with Iris Tours for our wedding. The car arrived right on time and was decorated, and the driver was very professional. Best car rental service in DHA Lahore!",
   },
   {
     name: "Hamid Raza",
@@ -57,7 +58,7 @@ const reviews = [
   {
     name: "Usman Butt",
     initials: "UB",
-    color: "#8B5CF6",
+    color: "#A78BFA",
     rating: 4,
     timeAgo: "1 month ago",
     content:
@@ -78,8 +79,9 @@ const reviews = [
     color: "#4285F4",
     rating: 5,
     timeAgo: "2 months ago",
+    translatedFrom: "Roman Urdu",
     content:
-      "Bahut acha service hai. Toyota Fortuner book ki thi northern tour ke liye. Driver experienced tha aur roads bhi safely handle ki. Sab log bohot khush they. Highly recommended!",
+      "Very good service. We booked a Toyota Fortuner for a tour of the north. The driver was experienced and drove safely. Everyone was very happy. Highly recommended!",
   },
   {
     name: "Rabia Zafar",
@@ -92,9 +94,9 @@ const reviews = [
   },
 ];
 
-function Stars({ rating, size = 15 }: { rating: number; size?: number }) {
+function Stars({ rating, size = 15, decorative = false }: { rating: number; size?: number; decorative?: boolean }) {
   return (
-    <span className="flex gap-0.5" aria-label={`${rating} out of 5 stars`}>
+    <span className="flex gap-0.5" role={decorative ? undefined : "img"} aria-label={decorative ? undefined : `${rating} out of 5 stars`} aria-hidden={decorative || undefined}>
       {[1, 2, 3, 4, 5].map((i) => (
         <Star key={i} size={size} aria-hidden="true" className={i <= rating ? "text-[#FBBC04] fill-[#FBBC04]" : "text-slate-300"} />
       ))}
@@ -118,7 +120,7 @@ export default function GoogleReviews() {
     <Section>
       <div className="grid gap-8 lg:grid-cols-12 lg:gap-10">
         <div className="lg:col-span-4">
-          <h2 className="text-[2.1rem] md:text-5xl">What customers say</h2>
+          <h2 id="customer-reviews-title" className="text-[2.1rem] md:text-5xl">What customers say</h2>
           <div className="mt-6 flex items-center gap-4 shadow-lift rounded-[1.6rem] bg-white ring-1 ring-slate-200/80 p-5">
             <GoogleIcon className="h-9 w-9 flex-shrink-0" />
             <div>
@@ -126,7 +128,7 @@ export default function GoogleReviews() {
                 <span className="font-display text-3xl font-semibold">
                   {OVERALL_RATING.toFixed(1)}
                 </span>
-                <Stars rating={Math.round(OVERALL_RATING)} size={17} />
+                <Stars rating={Math.round(OVERALL_RATING)} size={17} decorative />
               </p>
               <p className="text-sm text-text-secondary">From {TOTAL_REVIEWS}+ reviews on Google</p>
             </div>
@@ -141,14 +143,17 @@ export default function GoogleReviews() {
           </div>
         </div>
 
-        <ul className="-mx-5 flex snap-x snap-mandatory gap-4 overflow-x-auto px-5 pb-4 scrollbar-hide lg:col-span-8 lg:mx-0 lg:grid lg:grid-cols-2 lg:overflow-visible lg:px-0 lg:[&>li:nth-child(n+5)]:hidden">
+        <ul tabIndex={0} aria-labelledby="customer-reviews-title" className="-mx-5 flex snap-x snap-mandatory gap-4 overflow-x-auto px-5 pb-4 scrollbar-hide focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-ink lg:col-span-8 lg:mx-0 lg:grid lg:grid-cols-2 lg:overflow-visible lg:px-0 lg:[&>li:nth-child(n+5)]:hidden">
           {reviews.slice(0, 6).map((r) => (
             <li key={r.name} className="w-[84%] flex-shrink-0 snap-start sm:w-[55%] lg:w-auto">
               <figure className="flex h-full flex-col shadow-lift rounded-[1.6rem] bg-white ring-1 ring-slate-200/80 p-5 md:p-6">
                 <Stars rating={r.rating} />
-                <blockquote className="mt-3 flex-1 text-[15px] leading-relaxed text-text-primary">{r.content}</blockquote>
+                <div className="mt-3 flex-1">
+                  <blockquote className="text-[15px] leading-relaxed text-text-primary">{r.content}</blockquote>
+                  {r.translatedFrom && <p className="mt-2 text-xs text-slate-500">Translated from {r.translatedFrom}</p>}
+                </div>
                 <figcaption className="mt-5 flex items-center gap-3">
-                  <span className="flex h-10 w-10 items-center justify-center rounded-full text-sm font-semibold text-white" style={{ backgroundColor: r.color }} aria-hidden="true">
+                  <span className="flex h-10 w-10 items-center justify-center rounded-full text-sm font-semibold text-brand-ink" style={{ backgroundColor: r.color }} aria-hidden="true">
                     {r.initials}
                   </span>
                   <span>

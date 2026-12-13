@@ -23,7 +23,7 @@ export async function GET(
   { params }: { params: Promise<{ slug: string }> }
 ) {
   const { slug } = await params;
-  const vehicle = fleetData.find((v) => v.slug === slug) as any;
+  const vehicle = fleetData.find((v) => v.slug === slug);
 
   if (!vehicle) {
     return new NextResponse("Vehicle not found", { status: 404 });
@@ -32,6 +32,8 @@ export async function GET(
   // Production domain
   const baseUrl = "https://iristours.net";
   const pageUrl = `${baseUrl}/fleet/${vehicle.slug}`;
+  const luggage = String(vehicle.specifications?.luggage || 2);
+  const luggageLabel = /bag/i.test(luggage) ? luggage : `${luggage} bags`;
 
   // The text content returned at /fleet/[slug]/llms.txt
   // AI crawlers read this to understand the vehicle and your business
@@ -44,7 +46,7 @@ export async function GET(
 - **Transmission:** ${vehicle.transmission}
 - **Fuel Type:** ${vehicle.fuel || vehicle.fuelType}
 - **Passenger Capacity:** ${vehicle.seats} passengers
-- **Luggage Capacity:** ${vehicle.specifications?.luggage || vehicle.luggage || 2} bags
+- **Luggage Capacity:** ${luggageLabel}
 
 ## Description
 ${stripMarkdown(vehicle.description)}
@@ -53,12 +55,12 @@ ${stripMarkdown(vehicle.description)}
 ${(vehicle.features || []).map((f: string) => `- ${f}`).join("\n")}
 
 ## Rental Pricing (PKR)
-- Daily Rate: PKR ${(vehicle.rent?.daily || vehicle.rent?.local || vehicle.rent?.withDriver?.local || 0).toLocaleString()}
+- Daily Rate: PKR ${(vehicle.rent?.daily || vehicle.rent?.local || 0).toLocaleString()}
 - Weekly Rate: PKR ${(vehicle.rent?.weekly || 0).toLocaleString()}
 - Monthly Rate: PKR ${(vehicle.rent?.monthly || 0).toLocaleString()}
-- With Driver (Local): PKR ${(vehicle.rent?.withDriver?.local || vehicle.rent?.local || 0).toLocaleString()}
-- With Driver (Inter-City): PKR ${(vehicle.rent?.withDriver?.interCity || vehicle.rent?.interCity || 0).toLocaleString()}
-- With Driver (Outstation): PKR ${(vehicle.rent?.withDriver?.outstation || vehicle.rent?.outstation || 0).toLocaleString()}
+- With Driver (Local): PKR ${(vehicle.rent?.local || 0).toLocaleString()}
+- With Driver (Inter-City): PKR ${(vehicle.rent?.interCity || 0).toLocaleString()}
+- With Driver (Outstation): PKR ${(vehicle.rent?.outstation || 0).toLocaleString()}
 
 ## Rental Policies
 - **Fuel Policy:** ${vehicle.policies?.fuelPolicy || "Fuel included."}

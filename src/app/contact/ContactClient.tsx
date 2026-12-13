@@ -28,10 +28,8 @@ export default function ContactClient() {
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    const text = encodeURIComponent(
-      `Hi, my name is ${form.name}. I am interested in: ${form.service}.\n\nPhone: ${form.phone}\n\nMessage: ${form.message}`
-    );
-    window.open(`https://wa.me/${SECOND_PHONE.whatsapp}?text=${text}`, "_blank");
+    const message = `Hi, my name is ${form.name}. I am interested in: ${form.service}.\n\nPhone: ${form.phone}\n\nMessage: ${form.message}`;
+    window.open(whatsappLink(message), "_blank", "noopener,noreferrer");
   };
 
   const contacts = [
@@ -54,7 +52,7 @@ export default function ContactClient() {
               href={whatsappLink("Hi Iris Tours! I want to book a car.")}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2 rounded-full bg-[#25D366] hover:bg-[#1fb85a] px-7 py-3.5 font-semibold text-white transition-colors"
+              className="inline-flex items-center justify-center gap-2 rounded-full bg-whatsapp hover:bg-whatsapp-strong px-7 py-3.5 font-semibold text-white transition-colors"
             >
               <FaWhatsapp size={19} />
               WhatsApp {PHONE.display}
@@ -134,7 +132,7 @@ export default function ContactClient() {
                 </label>
               </div>
 
-              <button type="submit" className="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#25D366] py-4 text-base font-semibold text-white hover:bg-[#1fb85a] transition-colors sm:w-auto sm:px-8">
+              <button type="submit" className="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-full bg-whatsapp py-4 text-base font-semibold text-white hover:bg-whatsapp-strong transition-colors sm:w-auto sm:px-8">
                 <FaWhatsapp size={19} />
                 Send on WhatsApp
               </button>

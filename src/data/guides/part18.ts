@@ -258,7 +258,7 @@ For longer stays, see [monthly car rental](/blog/monthly-car-rental-lahore).
         h: "Car and safety",
         body: `::cars toyota-land-cruiser-prado, toyota-fortuner
 
-Drive only in daylight, check the [Met Office](https://www.pmd.gov.pk/en/) forecast, and keep spare days for weather. See [Skardu and Hunza in winter](/blog/skardu-hunza-in-winter).`,
+Drive only in daylight, check the [Met Office](https://weather.gov.pk/) forecast, and keep spare days for weather. See [Skardu and Hunza in winter](/blog/skardu-hunza-in-winter).`,
       },
     ],
     faqs: [

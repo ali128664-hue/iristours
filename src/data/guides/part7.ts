@@ -128,7 +128,7 @@ Local jeeps are needed for Ratti Gali and some side valleys; your driver will ar
 | September–October | Clear skies and autumn colour, fewer crowds |
 | November–April | Cold, with snow closing the upper valley |
 
-Check weather warnings from the [Pakistan Meteorological Department](https://www.pmd.gov.pk/en/) before you leave, especially in the monsoon. Because the valley runs along the Line of Control, also follow local administration advisories; foreign visitors should check permit requirements in advance.`,
+Check weather warnings from the [Pakistan Meteorological Department](https://weather.gov.pk/) before you leave, especially in the monsoon. Because the valley runs along the Line of Control, also follow local administration advisories; foreign visitors should check permit requirements in advance.`,
       },
       {
         h: "Which car to take",
@@ -297,7 +297,7 @@ Fuel, tolls and the driver's food and stay are added to the quote for outstation
 - **Expect delays** from landslides in July and August; keep a spare day.
 - **Carry cash**; card machines and ATMs are limited in the mountains.
 - **Altitude:** take it easy on the first day above 3,000 metres.
-- **Check advisories** from the [Pakistan Meteorological Department](https://www.pmd.gov.pk/en/) before crossing Babusar.
+- **Check advisories** from the [Pakistan Meteorological Department](https://weather.gov.pk/) before crossing Babusar.
 
 Background reading: [Karakoram Highway](https://en.wikipedia.org/wiki/Karakoram_Highway) and [Hunza Valley](https://en.wikipedia.org/wiki/Hunza_Valley).`,
       },

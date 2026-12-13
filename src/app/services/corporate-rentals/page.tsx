@@ -1,5 +1,6 @@
 import { Metadata } from "next";
 import ServicePage from "@/components/services/ServicePage";
+import { SERVICE_BOOKING_MESSAGES } from "@/lib/serviceBooking";
 
 export const metadata: Metadata = {
   title: "Corporate Car Rental in Lahore with Driver",
@@ -37,7 +38,7 @@ export default function CorporateRentalsPage() {
       crumb="Corporate rentals"
       title="Corporate car rental with drivers"
       intro="Daily staff transport, executive cars for visiting guests and monthly contracts for companies in Lahore and Islamabad."
-      whatsappMessage="Hi Iris Tours! I want a corporate car rental quote. Company name:"
+      whatsappMessage={SERVICE_BOOKING_MESSAGES["/services/corporate-rentals"]}
       features={[
         { title: "Monthly contracts", text: "Fixed monthly rate per car with driver, including maintenance and a replacement car if one is in the workshop." },
         { title: "Executive drivers", text: "Discreet, well-presented drivers who know the business districts, hotels and airports." },

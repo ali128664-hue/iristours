@@ -161,7 +161,7 @@ export default function Iris3DWorld() {
 
     // Glowing Photon Light Pulses along Spline
     const photonCount = isMobile ? 18 : 36;
-    const photons: { mesh: any; t: number; speed: number; laneOffset: number }[] = [];
+    const photons: { mesh: THREE.Mesh<THREE.SphereGeometry, THREE.MeshBasicMaterial>; t: number; speed: number; laneOffset: number }[] = [];
     const photonGeo = new THREE.SphereGeometry(0.18, 8, 8);
 
     for (let i = 0; i < photonCount; i++) {
@@ -342,7 +342,7 @@ export default function Iris3DWorld() {
       { geo: crystalGeoB, mat: crystalMatGold, pos: new THREE.Vector3(20, 22, -45), rotSpeed: -0.007 },
     ];
 
-    const crystalMeshes: { mesh: any; rotSpeed: number; initY: number }[] = [];
+    const crystalMeshes: { mesh: THREE.Mesh<THREE.BufferGeometry, THREE.MeshPhysicalMaterial>; rotSpeed: number; initY: number }[] = [];
     crystalConfigs.forEach((cfg) => {
       const mesh = new THREE.Mesh(cfg.geo, cfg.mat);
       mesh.position.copy(cfg.pos);
@@ -480,8 +480,8 @@ export default function Iris3DWorld() {
       let destCamX = mouseX * 3.0;
       let destCamY = 6;
       let destCamZ = 62;
-      let destTargetX = mouseX * 1.5;
-      let destTargetY = 3.8 - mouseY * 1.5;
+      const destTargetX = mouseX * 1.5;
+      const destTargetY = 3.8 - mouseY * 1.5;
       let destTargetZ = 30;
 
       if (scrollRatio <= 0.25) {

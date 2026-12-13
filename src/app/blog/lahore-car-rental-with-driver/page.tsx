@@ -94,7 +94,7 @@ export default function BlogPost() {
 
           <h2>The Chauffeur Advantage</h2>
           <p>
-            When you <Link href="/services/corporate-rentals" className="text-accent-primary hover:underline">book a dedicated car service</Link>, you aren't just renting a vehicle; you are buying back your time and peace of mind.
+            When you <Link href="/services/corporate-rentals" className="text-accent-primary hover:underline">book a dedicated car service</Link>, you aren&apos;t just renting a vehicle; you are buying back your time and peace of mind.
           </p>
 
           <h3>1. Uncompromising Punctuality</h3>
@@ -109,14 +109,14 @@ export default function BlogPost() {
           <p>Safety is our ultimate priority. Our chauffeurs undergo strict background checks, defensive driving courses, and regular health evaluations.</p>
 
           <h2>Conclusion</h2>
-          <p>Your time in this magnificent city shouldn't be spent stressing behind the wheel. Step into the back seat, relax, and let Iris Tours handle the roads.</p>
+          <p>Your time in this magnificent city shouldn&apos;t be spent stressing behind the wheel. Step into the back seat, relax, and let Iris Tours handle the roads.</p>
 
           <div className="mt-12 text-center p-8 bg-bg-secondary rounded-2xl border border-border-primary">
             <h3 className="text-2xl font-bold text-text-primary mb-3">Hire a Chauffeur-Driven Car in Lahore</h3>
             <p className="text-text-secondary text-sm max-w-md mx-auto mb-6">Rates starting from Rs. 4,500/day. Clean vehicles, polite drivers, guaranteed punctuality.</p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
               <a href="https://wa.me/923154973906?text=Hi!%20I%20need%20a%20car%20with%20driver%20in%20Lahore." target="_blank" rel="noopener noreferrer">
-                <Button variant="primary" className="px-8 py-3 bg-[#25D366] hover:bg-[#20ba59] text-white">Book on WhatsApp</Button>
+                <Button variant="primary" className="px-8 py-3 bg-whatsapp hover:bg-whatsapp-strong text-white">Book on WhatsApp</Button>
               </a>
               <Link href="/fleet">
                 <Button variant="outline" className="px-8 py-3">View Full Fleet</Button>

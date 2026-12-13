@@ -77,14 +77,14 @@ function Dropdown({ label, links, active }: { label: string; links: { name: stri
 }
 
 export default function Navbar() {
-  const [open, setOpen] = useState(false);
   const pathname = usePathname() || "/";
-  const { currency, toggleCurrency } = useCurrency();
+  return <NavbarForPath key={pathname} pathname={pathname} />;
+}
 
-  // Close the mobile menu after navigating
-  useEffect(() => {
-    setOpen(false);
-  }, [pathname]);
+function NavbarForPath({ pathname }: { pathname: string }) {
+  // A fresh mobile menu on navigation; no effect-driven update.
+  const [open, setOpen] = useState(false);
+  const { currency, toggleCurrency } = useCurrency();
 
   // Lock page scroll while the mobile menu is open; Esc closes it
   useEffect(() => {
@@ -219,7 +219,7 @@ export default function Navbar() {
             </button>
 
             <div className="mt-6 grid grid-cols-1 gap-3">
-              <a href={BOOK_URL} target="_blank" rel="noopener noreferrer" className="flex items-center justify-center gap-2 rounded-full bg-[#25D366] py-4 text-base font-semibold text-white">
+              <a href={BOOK_URL} target="_blank" rel="noopener noreferrer" className="flex items-center justify-center gap-2 rounded-full bg-whatsapp py-4 text-base font-semibold text-white">
                 <FaWhatsapp size={20} />
                 Book on WhatsApp
               </a>

@@ -14,7 +14,15 @@ import WhatsAppBookingPopup from "@/components/shared/WhatsAppBookingPopup";
 import { PHONE } from "@/lib/site";
 
 interface VehiclePricingProps {
-  rent: any;
+  rent: {
+    local?: number;
+    daily?: number;
+    interCity?: number;
+    outstation?: number;
+    weekly?: number;
+    monthly?: number;
+    withDriver?: { local?: number; interCity?: number; outstation?: number };
+  };
   whatsappUrl: string;
   vehicleName?: string;
   category?: string;
@@ -30,7 +38,7 @@ export default function VehiclePricing({ rent, whatsappUrl, vehicleName = "this 
     { label: "Northern areas, per day", value: rent?.withDriver?.outstation || rent?.outstation },
     { label: "Weekly", value: rent?.weekly },
     { label: "Monthly", value: rent?.monthly },
-  ].filter((r) => r.value);
+  ].filter((r): r is { label: string; value: number } => typeof r.value === "number" && r.value > 0);
 
   return (
     <div className="rounded-3xl border border-border-primary bg-bg-primary p-5 md:p-6">
@@ -67,7 +75,7 @@ export default function VehiclePricing({ rent, whatsappUrl, vehicleName = "this 
             href={whatsappUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="flex items-center justify-center gap-2 rounded-full bg-[#25D366] py-3 font-semibold text-white hover:bg-[#1fb85a] transition-colors"
+            className="flex items-center justify-center gap-2 rounded-full bg-whatsapp py-3 font-semibold text-white hover:bg-whatsapp-strong transition-colors"
           >
             <FaWhatsapp size={18} />
             WhatsApp

@@ -88,7 +88,7 @@ export default function BlogPost() {
           <p>The demand for the <strong>Toyota Fortuner for rent</strong> has skyrocketed in Pakistan, and for good reason:</p>
           <ul>
             <li><strong>Unmatched Road Presence:</strong> Its tall stance and aggressive styling make an immediate statement, perfect for VIP delegations and executive travel.</li>
-            <li><strong>Off-Road Capability:</strong> If your itinerary involves outstation travel to rugged terrains like Naran, Hunza, or Swat, the Fortuner's 4x4 capability ensures you never get stuck.</li>
+            <li><strong>Off-Road Capability:</strong> If your itinerary involves outstation travel to rugged terrains like Naran, Hunza, or Swat, the Fortuner&apos;s 4x4 capability ensures you never get stuck.</li>
             <li><strong>Spacious Luxury:</strong> Comfortably seating up to 6 passengers, it offers ample legroom and premium leather interiors for long-haul comfort.</li>
           </ul>
 
@@ -108,7 +108,7 @@ export default function BlogPost() {
 
           <h2>Conclusion</h2>
           <p>
-            Don't compromise on comfort or status. Elevate your journey and leave a lasting impression. Check out our full <Link href="/fleet/toyota-fortuner" className="text-accent-primary hover:underline">Toyota Fortuner details and pricing</Link> or get in touch to secure your ride.
+            Don&apos;t compromise on comfort or status. Elevate your journey and leave a lasting impression. Check out our full <Link href="/fleet/toyota-fortuner" className="text-accent-primary hover:underline">Toyota Fortuner details and pricing</Link> or get in touch to secure your ride.
           </p>
 
           <div className="mt-12 text-center p-8 bg-bg-secondary rounded-2xl border border-border-primary">
@@ -116,7 +116,7 @@ export default function BlogPost() {
             <p className="text-text-secondary text-sm max-w-md mx-auto mb-6">Instant confirmation via WhatsApp with verified drivers in Lahore DHA & Islamabad.</p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
               <a href="https://wa.me/923154973906?text=Hi!%20I%20want%20to%20rent%20a%20Toyota%20Fortuner%20in%20Lahore." target="_blank" rel="noopener noreferrer">
-                <Button variant="primary" className="px-8 py-3 bg-[#25D366] hover:bg-[#20ba59] text-white">Book via WhatsApp</Button>
+                <Button variant="primary" className="px-8 py-3 bg-whatsapp hover:bg-whatsapp-strong text-white">Book via WhatsApp</Button>
               </a>
               <Link href="/fleet/toyota-fortuner">
                 <Button variant="outline" className="px-8 py-3">View Vehicle Specs</Button>

@@ -376,7 +376,7 @@ Plan **two days** from Lahore, with a night in Balakot or Shogran.`,
 | October–November | Quiet, cold nights, autumn colour |
 | December–March | Snow; Shogran sometimes reachable, Siri Paye usually not |
 
-Check the [Met Office](https://www.pmd.gov.pk/en/) forecast before winter trips.`,
+Check the [Met Office](https://weather.gov.pk/) forecast before winter trips.`,
       },
       {
         h: "Car options",
@@ -428,7 +428,7 @@ Book a 4x4 to Kiwai; use local jeeps for Shogran and Siri Paye when the driver a
 - Drive only in daylight
 - Expect landslide delays in monsoon and snow closures in winter
 - Carry cash and warm clothes
-- Check the [Met Office](https://www.pmd.gov.pk/en/) forecast
+- Check the [Met Office](https://weather.gov.pk/) forecast
 
 Winter details in [Skardu and Hunza in winter](/blog/skardu-hunza-in-winter).`,
       },

@@ -3,6 +3,13 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
   async redirects() {
     return [
+      // Exact legacy aliases verified from Search Console and the live sitemap.
+      { source: "/toyota-fortuner-rent-a-car-in-lahore-pakistan", destination: "/fleet/toyota-fortuner", permanent: true },
+      { source: "/honda-brv-rent-a-car-in-lahore-pakistan", destination: "/fleet/honda-br-v", permanent: true },
+      { source: "/rent-a-car-in-dha-phase-2-lahore-with-driver", destination: "/areas/dha-phase-2-lahore", permanent: true },
+      { source: "/honda-civic-rent-a-car-in-lahore-pakistan", destination: "/fleet/honda-civic", permanent: true },
+      { source: "/contact-us", destination: "/contact", permanent: true },
+      { source: "/lahore/rent-a-car-service", destination: "/", permanent: true },
       {
         source: "/honda-brv",
         destination: "/fleet/honda-br-v",
@@ -176,6 +183,9 @@ const nextConfig: NextConfig = {
     ];
   },
   images: {
+    // Add variants that match the visible 80 px thumbnails at 2x and wide-screen hero assets.
+    imageSizes: [32, 48, 64, 96, 128, 160, 256, 288, 384],
+    deviceSizes: [640, 750, 828, 1080, 1200, 1440, 1920, 2048, 3840],
     remotePatterns: [
       { protocol: "https", hostname: "images.unsplash.com" },
       { protocol: "https", hostname: "upload.wikimedia.org" },

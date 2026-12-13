@@ -97,7 +97,7 @@ export default function BlogPost() {
             As we approached the iconic Badshahi Mosque, traffic came to its usual standstill. Carts, rickshaws, and pedestrians wove an intricate dance. If I were driving, I would be sweating over my side mirrors. Instead, I was taking photos from the back seat.
           </p>
           <p>
-            Our driver dropped us right at the VIP entrance. "Take your time, sir. Just call me five minutes before you are ready to leave, and I will be right here," he assured us.
+            Our driver dropped us right at the VIP entrance. &quot;Take your time, sir. Just call me five minutes before you are ready to leave, and I will be right here,&quot; he assured us.
           </p>
 
           <h2>A Feast at Haveli</h2>
@@ -114,7 +114,7 @@ export default function BlogPost() {
           </p>
           
           <p>
-            Want to recreate this perfect day out? Check out Iris Tours' <Link href="/services/corporate-rentals" className="text-accent-primary hover:underline">chauffeur services</Link> and let them handle the traffic while you enjoy the view.
+            Want to recreate this perfect day out? Check out Iris Tours&apos; <Link href="/services/corporate-rentals" className="text-accent-primary hover:underline">chauffeur services</Link> and let them handle the traffic while you enjoy the view.
           </p>
 
           <div className="mt-12 text-center p-8 bg-bg-secondary rounded-2xl border border-border-primary">
@@ -122,7 +122,7 @@ export default function BlogPost() {
             <p className="text-text-secondary text-sm max-w-md mx-auto mb-6">Explore Badshahi Mosque, Shalimar Gardens, and Liberty Market in air-conditioned luxury.</p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
               <a href="https://wa.me/923154973906?text=Hi!%20I%20want%20to%20book%20a%20car%20for%20a%20Lahore%20city%20tour." target="_blank" rel="noopener noreferrer">
-                <Button variant="primary" className="px-8 py-3 bg-[#25D366] hover:bg-[#20ba59] text-white">Book via WhatsApp</Button>
+                <Button variant="primary" className="px-8 py-3 bg-whatsapp hover:bg-whatsapp-strong text-white">Book via WhatsApp</Button>
               </a>
               <Link href="/fleet">
                 <Button variant="outline" className="px-8 py-3">View Fleet</Button>

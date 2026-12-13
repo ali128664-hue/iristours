@@ -38,6 +38,7 @@ export type PostCard = {
   desc: string;
   img: string;
   date: string;
+  updated?: string;
   readingTime: string;
   category: string;
 };
@@ -51,6 +52,7 @@ export function getPostCards(): PostCard[] {
       desc: g.description,
       img: g.image,
       date: g.date,
+      updated: g.updated,
       readingTime: `${readingMinutes(g)} min read`,
       category: g.category,
     })),
@@ -60,6 +62,7 @@ export function getPostCards(): PostCard[] {
       desc: b.desc,
       img: b.img,
       date: b.publishDate,
+      updated: b.updated,
       readingTime: b.readingTime || "5 min read",
       category: "Guides",
     })),

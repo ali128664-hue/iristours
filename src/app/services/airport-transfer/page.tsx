@@ -1,5 +1,7 @@
 import { Metadata } from "next";
+import Link from "next/link";
 import ServicePage from "@/components/services/ServicePage";
+import { SERVICE_BOOKING_MESSAGES } from "@/lib/serviceBooking";
 import { Section, SectionHeading } from "@/components/ui/Section";
 
 export const metadata: Metadata = {
@@ -47,7 +49,7 @@ export default function AirportTransferPage() {
       crumb="Airport transfer"
       title="Airport pickup and drop in Lahore and Islamabad"
       intro="Your driver waits at arrivals with your name on a board, tracks your flight and helps with luggage. Available 24 hours, for one-way or return trips."
-      whatsappMessage="Hi Iris Tours! I need an airport transfer. Flight number:"
+      whatsappMessage={SERVICE_BOOKING_MESSAGES["/services/airport-transfer"]}
       features={[
         { title: "We track your flight", text: "Arriving early or late, the driver adjusts to your actual landing time at no extra cost." },
         { title: "Meet and greet at arrivals", text: "A uniformed driver meets you with a name board and helps with your bags to the car." },
@@ -74,6 +76,9 @@ export default function AirportTransferPage() {
             </li>
           ))}
         </ul>
+        <p className="mt-6 text-text-secondary">
+          Flying into Lahore? Our <Link href="/blog/rent-a-car-lahore-airport" className="font-semibold text-accent-primary underline underline-offset-4">Lahore airport pickup guide</Link> explains what to share before arrival and where to meet your driver.
+        </p>
       </Section>
     </ServicePage>
   );

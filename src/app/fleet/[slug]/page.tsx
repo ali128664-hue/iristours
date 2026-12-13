@@ -96,7 +96,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default async function VehicleDetailPage({ params }: Props) {
   const { slug } = await params;
-  const vehicle = fleetData.find((v) => v.slug === slug) as any;
+  const vehicle = fleetData.find((v) => v.slug === slug);
 
   if (!vehicle) {
     notFound();
@@ -113,14 +113,15 @@ export default async function VehicleDetailPage({ params }: Props) {
   // WhatsApp number is set in src/lib/site.ts
   const whatsappUrl = whatsappLink(`Hello Iris Tours! I would like a quote for the ${vehicle.name}.\nPickup location:\nDestination:\nTravel date:\nRental duration:\nPlease confirm availability, total charges and booking terms.`);
 
-  // Schema.org Product markup — helps Google understand this is a rentable product
+  // Describe chauffeur-driven rentals as a service, not a product sale.
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Service",
     serviceType: "Chauffeur-driven car rental",
     image: vehicle.images.thumbnail.startsWith("http") ? vehicle.images.thumbnail : `https://iristours.net${vehicle.images.thumbnail}`,
     provider: { "@id": "https://iristours.net" },
-    name: `${vehicle.name} Rent a Car Lahore`,
+    name: `${vehicle.name} Rental with Driver in Lahore`,
+    url: `https://iristours.net/fleet/${vehicle.slug}`,
     description: stripMarkdown(vehicle.description),
     offers: {
       "@type": "Offer",
@@ -128,16 +129,13 @@ export default async function VehicleDetailPage({ params }: Props) {
       price: vehicle.rent.local,
       url: `https://iristours.net/fleet/${vehicle.slug}`,
       businessFunction: "http://purl.org/goodrelations/v1#LeaseOut",
-      seller: {
-        "@type": "LocalBusiness",
-        name: "Iris Tours",
-        address: {
-          "@type": "PostalAddress",
-          streetAddress: "143 Street, 153, Sector-H, DHA Phase-1",
-          addressLocality: "Lahore",
-          addressCountry: "PK",
-        },
-        telephone: "+92-315-497-3906",
+      seller: { "@id": "https://iristours.net" },
+      priceSpecification: {
+        "@type": "UnitPriceSpecification",
+        priceCurrency: "PKR",
+        price: vehicle.rent.local,
+        unitCode: "DAY",
+        unitText: "day",
       },
     },
   };
@@ -168,7 +166,7 @@ export default async function VehicleDetailPage({ params }: Props) {
   };
 
   const gallery: string[] = vehicle.images.gallery?.length ? vehicle.images.gallery : [vehicle.images.thumbnail];
-  const luggage = String(vehicle.specifications?.luggage || vehicle.luggage || "2 bags");
+  const luggage = String(vehicle.specifications?.luggage || "2 bags");
   const specs = [
     { icon: Users, label: "Seats", value: `${vehicle.seats}` },
     { icon: Settings2, label: "Gearbox", value: vehicle.transmission },
@@ -201,7 +199,7 @@ export default async function VehicleDetailPage({ params }: Props) {
             {/* Photos */}
             <div className="lg:col-span-7">
               <div className={`relative aspect-[16/10] overflow-hidden rounded-[1.8rem] ${/\.png$/i.test(gallery[0]) ? "car-stage" : "bg-slate-100"}`}>
-                <Image src={gallery[0]} alt={vehicle.name} fill priority sizes="(max-width: 1024px) 100vw, 58vw" className={/\.png$/i.test(gallery[0]) ? "object-contain px-6 pb-4 pt-10 md:px-12" : "object-cover"} />
+                <Image src={gallery[0]} alt={vehicle.name} fill loading="eager" fetchPriority="high" sizes="(max-width: 1024px) 100vw, 58vw" className={/\.png$/i.test(gallery[0]) ? "object-contain px-6 pb-4 pt-10 md:px-12" : "object-cover"} />
               </div>
               {gallery.length > 1 && (
                 <div className="mt-3">
@@ -270,12 +268,12 @@ export default async function VehicleDetailPage({ params }: Props) {
                 <h2 className="text-2xl">Rental rules</h2>
                 <dl className="mt-4 space-y-4">
                   {policies.map(({ icon: Icon, label, value }) => (
-                    <div key={label} className="flex gap-3">
-                      <Icon size={18} className="mt-0.5 flex-shrink-0 text-accent-primary" aria-hidden="true" />
-                      <div>
-                        <dt className="font-semibold text-text-primary">{label}</dt>
-                        <dd className="text-[15px] leading-relaxed text-text-secondary">{value}</dd>
-                      </div>
+                    <div key={label}>
+                      <dt className="flex items-center gap-3 font-semibold text-text-primary">
+                        <Icon size={18} className="flex-shrink-0 text-accent-primary" aria-hidden="true" />
+                        {label}
+                      </dt>
+                      <dd className="pl-[30px] text-[15px] leading-relaxed text-text-secondary">{value}</dd>
                     </div>
                   ))}
                 </dl>

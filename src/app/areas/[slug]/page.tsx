@@ -144,30 +144,18 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
     }))
   };
 
-  // AutoRental LocalBusiness Schema
+  // Describe a service area without representing it as a separate office.
   const localBusinessSchema = {
     "@context": "https://schema.org",
     "@type": "Service",
     "serviceType": "Chauffeur-driven car rental",
     "name": `Iris Tours - Rent a Car in ${area.name}`,
     "url": `https://iristours.net/areas/${area.slug}`,
-    "telephone": "+923154973906",
-    "priceRange": "PKR",
     "areaServed": {
       "@type": "Place",
       "name": area.name
     },
-    "provider": {
-      "@type": "LocalBusiness",
-      "name": "Iris Tours",
-      "telephone": "+923154973906",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "143 Street, 153, Sector-H, DHA Phase-1",
-        "addressLocality": "Lahore",
-        "addressCountry": "PK"
-      }
-    }
+    "provider": { "@id": "https://iristours.net" }
   };
 
   const whatsappInquiryUrl = whatsappLink(`Hi Iris Tours! I am looking for a rental car in ${area.name}. Please share available cars and rates.`);

@@ -23,6 +23,7 @@ import fleetData from "@/data/fleet.json";
 import { useCurrency } from "@/context/CurrencyContext";
 import { convertAndFormatPrice } from "@/utils/currency";
 import { PHONE, whatsappLink } from "@/lib/site";
+import { lahoreBookingDate, useSuggestedMinimumBookingDate } from "@/lib/bookingDates";
 
 const HERO_PHOTO = "/blog/rent-a-car-in-lahore-featured.jpg";
 const RATE_STRIP_SLUGS = ["toyota-yaris", "toyota-corolla-altis-1-6", "toyota-fortuner", "toyota-land-cruiser-v8"];
@@ -42,6 +43,8 @@ export default function HeroSection() {
   const [car, setCar] = useState(CAR_TYPES[2]);
   const [pickup, setPickup] = useState(PICKUPS[0]);
   const [date, setDate] = useState("");
+  const [dateError, setDateError] = useState(false);
+  const minimumDate = useSuggestedMinimumBookingDate();
   const [days, setDays] = useState("1");
 
   const rateStrip = RATE_STRIP_SLUGS.map((slug) => fleetData.find((v) => v.slug === slug)).filter(
@@ -138,8 +141,16 @@ export default function HeroSection() {
           {/* ─── Booking card ─────────────────────────────────────────────── */}
           <div className="iris-rise lg:col-span-5 xl:pl-6" style={{ animationDelay: "0.35s" }}>
             <form
+              noValidate
               onSubmit={(e) => {
                 e.preventDefault();
+                const dateInput = e.currentTarget.querySelector<HTMLInputElement>("input[type=date]");
+                if (dateInput?.validity.badInput || (date && date < lahoreBookingDate())) {
+                  setDateError(true);
+                  dateInput?.focus();
+                  return;
+                }
+                setDateError(false);
                 window.open(whatsappLink(message), "_blank", "noopener,noreferrer");
               }}
               className="shadow-float rounded-[1.75rem] bg-white p-5 text-text-primary sm:p-7"
@@ -174,8 +185,19 @@ export default function HeroSection() {
                 </label>
                 <div className="grid grid-cols-[1.5fr_1fr] gap-3">
                   <label className="block min-w-0">
-                    <span className="mb-1.5 block text-sm font-semibold">Date</span>
-                    <input type="date" value={date} onChange={(e) => setDate(e.target.value)} className={field} />
+                    <span className="mb-1.5 block text-sm font-semibold">Date (optional)</span>
+                    <input
+                      type="date"
+                      value={date}
+                      min={minimumDate}
+                      onChange={(e) => {
+                        setDate(e.target.value);
+                        setDateError(false);
+                      }}
+                      aria-invalid={dateError}
+                      aria-describedby={dateError ? "quick-book-date-error" : undefined}
+                      className={field}
+                    />
                   </label>
                   <label className="block min-w-0">
                     <span className="mb-1.5 block text-sm font-semibold">Days</span>
@@ -186,11 +208,16 @@ export default function HeroSection() {
                     </select>
                   </label>
                 </div>
+                {dateError && (
+                  <p id="quick-book-date-error" role="alert" className="text-sm font-medium text-red-700">
+                    Choose today or a future date in Pakistan, or leave the date blank.
+                  </p>
+                )}
               </div>
 
               <button
                 type="submit"
-                className="mt-6 flex w-full items-center justify-center gap-2.5 rounded-full bg-[#25D366] py-4 text-base font-semibold text-white transition-colors hover:bg-[#1eb85a]"
+                className="mt-6 flex w-full items-center justify-center gap-2.5 rounded-full bg-whatsapp py-4 text-base font-semibold text-white transition-colors hover:bg-whatsapp-strong"
               >
                 <FaWhatsapp size={21} aria-hidden="true" />
                 Request Quote on WhatsApp

@@ -7,12 +7,16 @@
  */
 
 import { Phone } from "lucide-react";
+import { usePathname } from "next/navigation";
+import { mobileBookingMessage } from "@/lib/serviceBooking";
 import { FaWhatsapp } from "react-icons/fa";
 import { PHONE, whatsappLink } from "@/lib/site";
 
 export default function MobileBottomBar() {
+  const pathname = usePathname();
   return (
-    <div
+    <nav
+      aria-label="Mobile quick booking"
       className="md:hidden fixed inset-x-0 bottom-0 z-40 border-t border-border-primary bg-white/95 backdrop-blur-md px-3 pt-2.5"
       style={{ paddingBottom: "max(0.625rem, env(safe-area-inset-bottom))" }}
     >
@@ -25,15 +29,15 @@ export default function MobileBottomBar() {
           Call
         </a>
         <a
-          href={whatsappLink("Hi Iris Tours! I want to ask about car rental rates and availability.")}
+          href={whatsappLink(mobileBookingMessage(pathname))}
           target="_blank"
           rel="noopener noreferrer"
-          className="flex items-center justify-center gap-2 rounded-full bg-[#25D366] py-3 text-[15px] font-semibold text-white active:bg-[#1fb85a]"
+          className="flex items-center justify-center gap-2 rounded-full bg-whatsapp py-3 text-[15px] font-semibold text-white active:bg-whatsapp-strong"
         >
           <FaWhatsapp size={19} />
           Book on WhatsApp
         </a>
       </div>
-    </div>
+    </nav>
   );
 }

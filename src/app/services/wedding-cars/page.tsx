@@ -1,5 +1,6 @@
 import { Metadata } from "next";
 import ServicePage from "@/components/services/ServicePage";
+import { SERVICE_BOOKING_MESSAGES } from "@/lib/serviceBooking";
 
 export const metadata: Metadata = {
   title: "Wedding Car Rental Lahore | Prado, V8 & Mercedes",
@@ -37,7 +38,7 @@ export default function WeddingCarsPage() {
       crumb="Wedding cars"
       title="Luxury Wedding Car Rental in Lahore"
       intro="Decorated Prado, Land Cruiser V8, Mercedes and Audi for the barat, mehndi and valima, with a smartly dressed driver who knows the venue routes."
-      whatsappMessage={"Hello Iris Tours! I would like a wedding car quotation.\nWedding date:\nEvent (Barat, Mehndi or Walima):\nPickup location:\nVenue:\nPreferred vehicle:\nNumber of cars:\nRental duration:\nDecoration preference:\nPlease confirm availability, total price and booking terms."}
+      whatsappMessage={SERVICE_BOOKING_MESSAGES["/services/wedding-cars"]}
       features={[
         { title: "Floral decoration", text: "Fresh flower decoration matched to your theme and colours. Tell us what you have in mind." },
         { title: "Smart, punctual drivers", text: "Drivers arrive early, dressed for the occasion, and handle the convoy timing for you." },

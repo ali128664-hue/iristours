@@ -244,7 +244,7 @@ export default async function GuidePage({ params }: Props) {
                   href={whatsappLink(`Hi Iris Tours, I read "${g.title}" and want to book a car.`)}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="mt-5 flex items-center justify-center gap-2 rounded-full bg-[#25D366] py-3.5 font-semibold text-white hover:bg-[#1eb85a]"
+                  className="mt-5 flex items-center justify-center gap-2 rounded-full bg-whatsapp py-3.5 font-semibold text-white hover:bg-whatsapp-strong"
                 >
                   <FaWhatsapp size={20} aria-hidden="true" /> WhatsApp us
                 </a>

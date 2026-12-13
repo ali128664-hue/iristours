@@ -331,7 +331,7 @@ export default function SafeIntercityCarRentalBlog() {
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                <Button variant="primary" className="px-8 py-3 bg-[#25D366] hover:bg-[#20ba59] text-white font-bold">
+                <Button variant="primary" className="px-8 py-3 bg-whatsapp hover:bg-whatsapp-strong text-white font-bold">
                   Book on WhatsApp (24/7)
                 </Button>
               </a>

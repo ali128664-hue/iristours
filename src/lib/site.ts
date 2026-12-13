@@ -15,7 +15,7 @@ export const PHONE = {
   international: "+92 315 497 3906",
 };
 
-/** Second number (shown on the contact page; contact-form messages go here) */
+/** Secondary WhatsApp number shown on Contact, also used for payment receipts */
 export const SECOND_PHONE = {
   tel: "+923066305875",
   display: "0306-6305875",

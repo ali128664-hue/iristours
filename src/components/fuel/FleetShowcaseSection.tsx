@@ -38,7 +38,7 @@ export default function FleetShowcaseSection() {
           <div className="inline-flex items-center gap-2 bg-accent-primary/10 border border-accent-primary/30 px-4 py-1.5 rounded-full mb-4 shadow-xs">
             <Sparkles size={14} className="text-accent-primary" />
             <span className="text-xs font-black uppercase tracking-widest text-accent-primary">
-              Pakistan's Premier Car Rental Service
+              Pakistan&apos;s Premier Car Rental Service
             </span>
           </div>
 

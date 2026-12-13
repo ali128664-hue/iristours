@@ -55,7 +55,7 @@ The lesson: don't drive into a heavy snow forecast, don't drive after sunset, an
         h: "A safe Murree plan from Lahore",
         body: `::route Lahore > (M-2, about 4.5 h) > Islamabad > (Murree Expressway, 1.5–2 h) > Murree
 
-1. **Check the forecast** from the [Pakistan Meteorological Department](https://www.pmd.gov.pk/en/) and official Murree announcements.
+1. **Check the forecast** from the [Pakistan Meteorological Department](https://weather.gov.pk/) and official Murree announcements.
 2. **Book the hotel** and keep the confirmation.
 3. **Book a 4x4 with chains** and an experienced driver.
 4. **Leave Lahore early** so you reach Murree by early afternoon. Morning fog on the M-2 can delay you; see the [fog guide](/blog/lahore-smog-fog-travel-guide).
@@ -114,7 +114,7 @@ Plan these for June to September: see [Lahore to Naran Kaghan](/blog/lahore-to-n
       },
       {
         h: "NDMA-style safety checklist",
-        body: `- Check forecasts from the [Pakistan Meteorological Department](https://www.pmd.gov.pk/en/) before leaving.
+        body: `- Check forecasts from the [Pakistan Meteorological Department](https://weather.gov.pk/) before leaving.
 - Keep **alternative dates and destinations** in case roads close.
 - **Don't drive after dark** on mountain roads.
 - Carry **warm clothing, medicines, water and food** for delays.
@@ -304,7 +304,7 @@ Flights to Skardu and Gilgit are **often cancelled in bad weather**, sometimes s
 - **Fuel stations** are fewer; our drivers plan refills.
 - **Short daylight**: drive only by day.
 
-Check forecasts and advisories from the [Pakistan Meteorological Department](https://www.pmd.gov.pk/en/) before every leg.`,
+Check forecasts and advisories from the [Pakistan Meteorological Department](https://weather.gov.pk/) before every leg.`,
       },
       {
         h: "Car and driver",

@@ -1,7 +1,7 @@
 "use client";
 
-import React, { createContext, useContext, useState, useEffect } from 'react';
-import { Currency } from '@/utils/currency';
+import React, { createContext, useContext, useSyncExternalStore } from "react";
+import type { Currency } from "@/utils/currency";
 
 interface CurrencyContextType {
   currency: Currency;
@@ -10,34 +10,44 @@ interface CurrencyContextType {
 }
 
 const CurrencyContext = createContext<CurrencyContextType | undefined>(undefined);
+const currencyEvent = "iris:currency";
+let inMemoryCurrency: Currency = "PKR";
+
+function subscribeToCurrency(listener: () => void) {
+  const storageListener = (event: StorageEvent) => {
+    if (!event.key || event.key === "currency") listener();
+  };
+  window.addEventListener("storage", storageListener);
+  window.addEventListener(currencyEvent, listener);
+  return () => {
+    window.removeEventListener("storage", storageListener);
+    window.removeEventListener(currencyEvent, listener);
+  };
+}
+
+function readCurrency(): Currency {
+  try {
+    return localStorage.getItem("currency") === "USD" ? "USD" : "PKR";
+  } catch {
+    return inMemoryCurrency;
+  }
+}
+
+function setCurrency(currency: Currency) {
+  inMemoryCurrency = currency;
+  try {
+    localStorage.setItem("currency", currency);
+  } catch {
+    // Continue using the selected currency in this tab if storage is disabled.
+  }
+  window.dispatchEvent(new Event(currencyEvent));
+}
+
+const serverCurrency = (): Currency => "PKR";
 
 export const CurrencyProvider = ({ children }: { children: React.ReactNode }) => {
-  const [currency, setCurrencyState] = useState<Currency>('PKR');
-  const [mounted, setMounted] = useState(false);
-
-  useEffect(() => {
-    setMounted(true);
-    const savedCurrency = localStorage.getItem('currency') as Currency;
-    if (savedCurrency && (savedCurrency === 'PKR' || savedCurrency === 'USD')) {
-      setCurrencyState(savedCurrency);
-    }
-  }, []);
-
-  const setCurrency = (newCurrency: Currency) => {
-    setCurrencyState(newCurrency);
-    localStorage.setItem('currency', newCurrency);
-  };
-
-  const toggleCurrency = () => {
-    setCurrency(currency === 'PKR' ? 'USD' : 'PKR');
-  };
-
-  // Prevent hydration mismatch by defaulting to PKR or waiting for mount
-  // It's usually fine to render the initial state (PKR) and then re-render if needed
-  if (!mounted) {
-    return <CurrencyContext.Provider value={{ currency: 'PKR', toggleCurrency, setCurrency }}>{children}</CurrencyContext.Provider>;
-  }
-
+  const currency = useSyncExternalStore(subscribeToCurrency, readCurrency, serverCurrency);
+  const toggleCurrency = () => setCurrency(currency === "PKR" ? "USD" : "PKR");
   return (
     <CurrencyContext.Provider value={{ currency, toggleCurrency, setCurrency }}>
       {children}
@@ -48,7 +58,7 @@ export const CurrencyProvider = ({ children }: { children: React.ReactNode }) =>
 export const useCurrency = () => {
   const context = useContext(CurrencyContext);
   if (context === undefined) {
-    throw new Error('useCurrency must be used within a CurrencyProvider');
+    throw new Error("useCurrency must be used within a CurrencyProvider");
   }
   return context;
 };

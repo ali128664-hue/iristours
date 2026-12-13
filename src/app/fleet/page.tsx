@@ -1,4 +1,5 @@
 import { Metadata } from "next";
+import Link from "next/link";
 import FleetClient from "@/components/fleet/FleetClient";
 import PageHeader from "@/components/ui/PageHeader";
 import { Section } from "@/components/ui/Section";
@@ -45,6 +46,9 @@ export default function FleetPage() {
       />
       <FleetClient initialData={fleetData} />
       <Section className="pt-0 md:pt-0">
+        <p className="mb-6 text-text-secondary">
+          Comparing trip costs? See our <Link href="/blog/rent-a-car-lahore-price-list" className="font-semibold text-accent-primary underline underline-offset-4">Lahore car rental price guide</Link> for city and outstation day rates, plus weekly and monthly examples.
+        </p>
         <CtaBand title="Can't decide on a car?" text="Tell us how many people are travelling and where. We will suggest the right car and send the price." />
       </Section>
     </>

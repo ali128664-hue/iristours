@@ -8,14 +8,14 @@
 
 "use client";
 
-import { useEffect, useMemo, useState, Suspense } from "react";
+import { useMemo, useState, Suspense } from "react";
 import { useSearchParams } from "next/navigation";
 import { Search, X } from "lucide-react";
 import clsx from "clsx";
-import VehicleCard from "./VehicleCard";
+import VehicleCard, { type VehicleCardData } from "./VehicleCard";
 
 interface FleetClientProps {
-  initialData: any[];
+  initialData: (VehicleCardData & { year: number })[];
 }
 
 const CATEGORIES = [
@@ -29,30 +29,27 @@ const CATEGORIES = [
 
 const SORTS = ["Lowest price", "Highest price", "Most seats", "Newest"];
 
-const priceOf = (v: any) => v.rent?.local ?? v.rent?.daily ?? v.rent?.withDriver?.local ?? 0;
+const priceOf = (v: VehicleCardData) => v.rent?.local ?? v.rent?.daily ?? v.rent?.withDriver?.local ?? 0;
 
 export default function FleetClient({ initialData }: FleetClientProps) {
   return (
     <Suspense fallback={<div className="container mx-auto px-5 py-16 text-text-secondary">Loading cars...</div>}>
-      <FleetClientContent initialData={initialData} />
+      <FleetCategoryFromUrl initialData={initialData} />
     </Suspense>
   );
 }
 
-function FleetClientContent({ initialData }: FleetClientProps) {
+function FleetCategoryFromUrl({ initialData }: FleetClientProps) {
+  const param = useSearchParams().get("category")?.toLowerCase();
+  const initialCategory = CATEGORIES.find((item) => item.value.toLowerCase() === param)?.value ?? "All";
+  return <FleetClientContent key={initialCategory} initialData={initialData} initialCategory={initialCategory} />;
+}
+
+function FleetClientContent({ initialData, initialCategory }: FleetClientProps & { initialCategory: string }) {
   const [query, setQuery] = useState("");
-  const [category, setCategory] = useState("All");
+  const [category, setCategory] = useState(initialCategory);
   const [brand, setBrand] = useState("All");
   const [sort, setSort] = useState(SORTS[0]);
-
-  // Pick up ?category=SUV (any letter case) from links on other pages
-  const searchParams = useSearchParams();
-  useEffect(() => {
-    const param = searchParams.get("category");
-    if (!param) return;
-    const match = CATEGORIES.find((c) => c.value.toLowerCase() === param.toLowerCase());
-    if (match) setCategory(match.value);
-  }, [searchParams]);
 
   const brands = useMemo(() => ["All", ...Array.from(new Set(initialData.map((v) => v.brand))).sort()], [initialData]);
 

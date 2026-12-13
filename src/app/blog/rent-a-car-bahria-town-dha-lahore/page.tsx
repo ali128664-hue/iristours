@@ -77,14 +77,14 @@ export default function BlogPost() {
 
         <div className="article-body  prose-p:text-text-secondary prose-headings:text-text-primary max-w-none">
           <p className="text-lg leading-relaxed">
-            Living in or visiting the upscale neighborhoods of South Lahore means you expect a certain standard of service. When you are looking to <strong>rent a car in Bahria Town Lahore</strong> or need immediate transport in DHA, you shouldn't have to wait hours for an unreliable cab to arrive from the other side of the city.
+            Living in or visiting the upscale neighborhoods of South Lahore means you expect a certain standard of service. When you are looking to <strong>rent a car in Bahria Town Lahore</strong> or need immediate transport in DHA, you shouldn&apos;t have to wait hours for an unreliable cab to arrive from the other side of the city.
           </p>
           
           <p>
-            At Iris Tours, we specialize in hyper-local, premium chauffeur-driven car rentals tailored specifically for Lahore's most prestigious communities.
+            At Iris Tours, we specialize in hyper-local, premium chauffeur-driven car rentals tailored specifically for Lahore&apos;s most prestigious communities.
           </p>
 
-          <h2>Serving Lahore's Premium Neighborhoods</h2>
+          <h2>Serving Lahore&apos;s Premium Neighborhoods</h2>
           <p>Our logistical hubs are strategically placed to ensure rapid response times across South Lahore. We provide direct doorstep service to:</p>
           <ul>
             <li><strong>Bahria Town &amp; Sector Targets:</strong> Rapid deployment to all sectors, including Safari Villas, Sector C, and the Grand Jamia Mosque area.</li>
@@ -99,7 +99,7 @@ export default function BlogPost() {
           </p>
           
           <p>
-            Our chauffeurs are intimately familiar with the layout of Bahria Town's sectors and DHA's phases, ensuring you reach your destination via the fastest, most efficient routes.
+            Our chauffeurs are intimately familiar with the layout of Bahria Town&apos;s sectors and DHA&apos;s phases, ensuring you reach your destination via the fastest, most efficient routes.
           </p>
 
           <h2>A Fleet for Every Occasion</h2>
@@ -108,14 +108,14 @@ export default function BlogPost() {
           </p>
 
           <h2>Conclusion</h2>
-          <p>Don't settle for subpar transportation in premium neighborhoods. Experience the convenience of a high-end car rental service that respects your time and your lifestyle.</p>
+          <p>Don&apos;t settle for subpar transportation in premium neighborhoods. Experience the convenience of a high-end car rental service that respects your time and your lifestyle.</p>
 
           <div className="mt-12 text-center p-8 bg-bg-secondary rounded-2xl border border-border-primary">
             <h3 className="text-2xl font-bold text-text-primary mb-3">Book Your Ride in DHA or Bahria Town</h3>
             <p className="text-text-secondary text-sm max-w-md mx-auto mb-6">Chauffeur-driven delivery right to your door within minutes.</p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
               <a href="https://wa.me/923154973906?text=Hi!%20I%20need%20a%20car%20in%20DHA%20/%20Bahria%20Town%20Lahore." target="_blank" rel="noopener noreferrer">
-                <Button variant="primary" className="px-8 py-3 bg-[#25D366] hover:bg-[#20ba59] text-white">Book via WhatsApp</Button>
+                <Button variant="primary" className="px-8 py-3 bg-whatsapp hover:bg-whatsapp-strong text-white">Book via WhatsApp</Button>
               </a>
               <Link href="/areas">
                 <Button variant="outline" className="px-8 py-3">View Service Areas</Button>

@@ -1,5 +1,6 @@
 import { Metadata } from "next";
 import Link from "next/link";
+import fleetData from "@/data/fleet.json";
 import { Button } from "@/components/ui/Button";
 
 export const metadata: Metadata = {
@@ -25,7 +26,30 @@ export const metadata: Metadata = {
 
 export default function RentACarInLahoreBlog() {
   const publishDate = "2026-10-15";
-  const todayIso = new Date().toISOString().split("T")[0];
+  const modifiedDate = "2026-12-13";
+  const pkr = (amount: number) => `Rs. ${amount.toLocaleString("en-PK")}`;
+  const displayRates = [
+    ["toyota-yaris", "City trips and airport pickups"],
+    ["toyota-corolla-altis-1-6", "City trips, family visits and motorway travel"],
+    ["honda-civic", "Business meetings and airport transfers"],
+    ["toyota-fortuner", "Family road trips and weddings"],
+    ["toyota-land-cruiser-prado", "Out-of-town trips and weddings"],
+    ["toyota-land-cruiser-v8", "Weddings and executive travel"],
+    ["toyota-hiace-grand-cabin", "Family and group trips"],
+  ] as const;
+  const priceTableData = displayRates.flatMap(([slug, bestFor]) => {
+    const car = fleetData.find((vehicle) => vehicle.slug === slug);
+    return car ? [{
+      slug: car.slug,
+      vehicle: car.name,
+      category: car.category === "Luxury" ? "Luxury car" : car.category,
+      cityDaily: pkr(car.rent.local),
+      interCity: pkr(car.rent.interCity),
+      bestFor,
+    }] : [];
+  });
+  const examples = priceTableData.filter(({ slug }) => ["toyota-yaris", "honda-civic", "toyota-fortuner"].includes(slug));
+  const pricingAnswer = `Example chauffeur-driven city rates: ${examples.map(({ vehicle, cityDaily }) => `${vehicle} at ${cityDaily}/day`).join("; ")}. Ask for a written quote to confirm availability and the total for your route.`;
 
   const blogSchema = {
     "@context": "https://schema.org",
@@ -37,7 +61,7 @@ export default function RentACarInLahoreBlog() {
         "description": "Comprehensive guide for renting a car in Lahore. Includes 2026 price list, chauffeur benefits, popular vehicles, airport transfers, and booking tips.",
         "image": "https://iristours.net/blog/rent-a-car-in-lahore-featured.jpg",
         "datePublished": publishDate,
-        "dateModified": todayIso,
+        "dateModified": modifiedDate,
         "author": {
           "@type": "Organization",
           "name": "Iris Tours",
@@ -86,7 +110,7 @@ export default function RentACarInLahoreBlog() {
             "name": "How much does it cost to rent a car in Lahore per day?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Daily car rental rates in Lahore start from Rs. 4,500 to Rs. 6,000 for budget hatchbacks (Suzuki Alto, Wagon R), Rs. 7,000 to Rs. 9,000 for comfortable sedans (Toyota Yaris, Corolla GLi/Altis), and Rs. 18,000 to Rs. 28,000 for luxury SUVs like the Toyota Fortuner. Rates typically include a professional chauffeur."
+              "text": pricingAnswer
             }
           },
           {
@@ -126,64 +150,6 @@ export default function RentACarInLahoreBlog() {
     ]
   };
 
-  const priceTableData = [
-    {
-      vehicle: "Toyota Yaris (AT)",
-      category: "Economy Sedan",
-      cityDaily: "Rs. 7,000",
-      interCity: "Rs. 9,000",
-      bestFor: "Daily commute, airport pickup, business errands",
-      slug: "toyota-yaris",
-    },
-    {
-      vehicle: "Toyota Corolla Altis 1.6",
-      category: "Standard Sedan",
-      cityDaily: "Rs. 8,000",
-      interCity: "Rs. 10,000",
-      bestFor: "Family city tours, executive comfort, motorway travel",
-      slug: "toyota-corolla-altis-1-6",
-    },
-    {
-      vehicle: "Honda Civic (Oriel / RS)",
-      category: "Premium Sedan",
-      cityDaily: "Rs. 11,000 - 13,000",
-      interCity: "Rs. 14,000",
-      bestFor: "VIP arrivals, business meetings, wedding entries",
-      slug: "honda-civic",
-    },
-    {
-      vehicle: "Hyundai Sonata",
-      category: "Executive Luxury",
-      cityDaily: "Rs. 16,000",
-      interCity: "Rs. 20,000",
-      bestFor: "Corporate delegations, luxury weddings, VIP hosting",
-      slug: "hyundai-sonata",
-    },
-    {
-      vehicle: "Toyota Fortuner (Sigma 4)",
-      category: "Luxury 4x4 SUV",
-      cityDaily: "Rs. 18,000 - 22,000",
-      interCity: "Rs. 22,000 - 25,000",
-      bestFor: "Northern trips, protocol security, wedding cavalcade",
-      slug: "toyota-fortuner-for-rent",
-    },
-    {
-      vehicle: "Toyota Land Cruiser V8 / Prado",
-      category: "VIP Elite SUV",
-      cityDaily: "Rs. 25,000 - 45,000",
-      interCity: "Rs. 32,000 - 55,000",
-      bestFor: "High-level protocol, diplomats, prestigious events",
-      slug: "luxury-car-rental-lahore",
-    },
-    {
-      vehicle: "Toyota Hiace Grand Cabin",
-      category: "13-14 Seater Van",
-      cityDaily: "Rs. 12,000 - 15,000",
-      interCity: "Rs. 16,000 - 20,000",
-      bestFor: "Large family trips, group tours, corporate teams",
-      slug: "toyota-hiace-grand-cabin-rental",
-    },
-  ];
 
   return (
     <div className="bg-bg-primary min-h-screen pt-8 pb-16 md:pt-12 md:pb-20">
@@ -213,7 +179,7 @@ export default function RentACarInLahoreBlog() {
           <div className="flex flex-wrap items-center gap-4 text-xs sm:text-sm text-text-secondary">
             <span>By <strong className="text-text-primary">Iris Tours Editorial Team</strong></span>
             <span>•</span>
-            <time dateTime={publishDate}>Updated October 2026</time>
+            <time dateTime={modifiedDate}>Updated December 2026</time>
             <span>•</span>
             <span>7 min read</span>
             <span>•</span>
@@ -242,7 +208,7 @@ export default function RentACarInLahoreBlog() {
             <span>⚡ Quick Answer: How to Rent a Car in Lahore</span>
           </h2>
           <p className="text-text-secondary text-sm leading-relaxed mb-3">
-            To <strong>rent a car in Lahore</strong> at the best price with maximum safety, opt for a <strong>chauffeur-driven service</strong> from an established provider like <strong>Iris Tours</strong>. Daily rates range from <strong>Rs. 7,000/day</strong> for automatic sedans (Toyota Yaris/Corolla) up to <strong>Rs. 22,000/day</strong> for 7-seater luxury SUVs (Toyota Fortuner). Booking requires only your CNIC/Passport, zero security collateral headaches, and vehicles are delivered straight to your door or terminal curb at Allama Iqbal International Airport.
+            {pricingAnswer}
           </p>
           <div className="flex items-center gap-4 pt-2">
             <a
@@ -274,7 +240,7 @@ export default function RentACarInLahoreBlog() {
             Rent a Car in Lahore Price List (2026 Fleet Rates)
           </h2>
           <p>
-            Transparency in pricing is what separates a reliable car rental agency from roadside brokers. At Iris Tours, we maintain fixed, upfront, and competitive rates with zero surprise charges. Below is our comprehensive 2026 price breakdown:
+            These are published example rates with a driver for selected Iris Tours vehicles. Confirm your route, dates, and total charges before booking.
           </p>
 
           {/* Pricing Table */}
@@ -290,16 +256,12 @@ export default function RentACarInLahoreBlog() {
                 </tr>
               </thead>
               <tbody className="divide-y divide-border-primary/60 bg-bg-secondary/40">
-                {priceTableData.map((row, idx) => (
-                  <tr key={idx} className="hover:bg-bg-secondary/80 transition-colors">
+                {priceTableData.map((row) => (
+                  <tr key={row.slug} className="hover:bg-bg-secondary/80 transition-colors">
                     <td className="p-3 sm:p-4 font-semibold text-text-primary">
-                      {row.slug.startsWith("http") ? (
-                        row.vehicle
-                      ) : (
-                        <Link href={row.slug.includes("/") ? row.slug : `/fleet/${row.slug}`} className="hover:text-accent-primary underline decoration-dotted">
-                          {row.vehicle}
-                        </Link>
-                      )}
+                      <Link href={`/fleet/${row.slug}`} className="hover:text-accent-primary underline decoration-dotted">
+                        {row.vehicle}
+                      </Link>
                     </td>
                     <td className="p-3 sm:p-4 text-text-secondary">{row.category}</td>
                     <td className="p-3 sm:p-4 text-accent-primary font-bold">{row.cityDaily}</td>
@@ -375,10 +337,10 @@ export default function RentACarInLahoreBlog() {
           </p>
 
           <h3 className="text-xl font-bold text-text-primary mt-6 mb-2">
-            2. Executive &amp; Luxury Sedans (Honda Civic, Hyundai Sonata &amp; Mercedes)
+            2. Executive &amp; Luxury Sedans (Honda Civic &amp; Mercedes-Benz C-Class)
           </h3>
           <p>
-            For visiting overseas clients, high-profile executives, or making an entrance at luxury dining venues, our <Link href="/fleet/honda-civic" className="text-accent-primary hover:underline">Honda Civic RS</Link> and <Link href="/services/corporate-rentals" className="text-accent-primary hover:underline">Hyundai Sonata</Link> provide panoramic sunroofs, plush leather upholstery, whisper-quiet cabin acoustics, and executive road presence.
+            For airport pickups, visiting clients and business meetings, compare the <Link href="/fleet/honda-civic" className="text-accent-primary hover:underline">Honda Civic</Link> and <Link href="/fleet/mercedes-benz-c-class-c180" className="text-accent-primary hover:underline">Mercedes-Benz C-Class</Link>. For a recurring schedule, see <Link href="/services/corporate-rentals" className="text-accent-primary hover:underline">corporate car rentals</Link>.
           </p>
 
           <h3 className="text-xl font-bold text-text-primary mt-6 mb-2">
@@ -499,7 +461,7 @@ export default function RentACarInLahoreBlog() {
                 Q1: How much is rent a car in Lahore per day?
               </h3>
               <p className="text-sm text-text-secondary">
-                Daily rates vary by class: Economy sedans like Toyota Yaris start at Rs. 7,000/day; standard sedans like Toyota Corolla Altis are Rs. 8,000/day; luxury sedans like Honda Civic are Rs. 11,000–13,000/day; and premium SUVs like Toyota Fortuner cost between Rs. 18,000 and Rs. 22,000/day with an expert chauffeur.
+                {pricingAnswer}
               </p>
             </div>
 
@@ -558,7 +520,7 @@ export default function RentACarInLahoreBlog() {
                 rel="noopener noreferrer"
                 className="w-full sm:w-auto"
               >
-                <Button variant="primary" className="w-full sm:w-auto px-8 py-3.5 bg-[#25D366] hover:bg-[#20ba59] text-white font-bold flex items-center justify-center gap-2 shadow-lg">
+                <Button variant="primary" className="w-full sm:w-auto px-8 py-3.5 bg-whatsapp hover:bg-whatsapp-strong text-white font-bold flex items-center justify-center gap-2 shadow-lg">
                   <span>💬 Book on WhatsApp</span>
                 </Button>
               </a>

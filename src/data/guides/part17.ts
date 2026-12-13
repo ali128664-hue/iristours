@@ -347,7 +347,7 @@ More detail in [fuel cost of road trips](/blog/fuel-cost-road-trips-from-lahore)
       },
       {
         h: "How to plan",
-        body: `1. **Watch the forecast** from the [Met Office](https://www.pmd.gov.pk/en/).
+        body: `1. **Watch the forecast** from the [Met Office](https://weather.gov.pk/).
 2. **Book a hotel** for the night, not just a day trip.
 3. **Book a 4x4 with chains** and an experienced driver.
 4. **Leave early**, reaching Murree by early afternoon.
@@ -438,7 +438,7 @@ Background on the region in our [Chitral and Kalash guide](/blog/lahore-to-chitr
         body: `::route Lahore > (M-2, M-1, Swat Expressway) > Chakdara > Dir > Lowari Tunnel > Chitral > Kalash valleys
 
 - Plan **two days** each way
-- Snow can close approach roads; check the [Met Office](https://www.pmd.gov.pk/en/) and local advisories
+- Snow can close approach roads; check the [Met Office](https://weather.gov.pk/) and local advisories
 - Book a **4x4** with an experienced mountain driver
 - Carry very warm clothing; valleys are cold and power is limited
 

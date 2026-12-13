@@ -10,7 +10,7 @@
 import fleetData from "@/data/fleet.json";
 import toursData from "@/data/tours.json";
 import serviceAreas from "@/data/serviceAreas.json";
-import { getPostCards, getGuides } from "@/data/guides";
+import { getPostCards } from "@/data/guides";
 
 export const SITE = "https://iristours.net";
 
@@ -44,8 +44,6 @@ const STATIC_PAGES: [string, string, number][] = [
   ["/fleet", "Cars and rates", 0.95],
   ["/fuel-prices-pakistan", "Petrol price today", 0.9],
   ["/areas", "Areas we cover", 0.9],
-  ["/services", "Services", 0.9],
-  ["/tours", "Tours", 0.85],
   ["/blog", "Blog and guides", 0.85],
   ["/about", "About us", 0.7],
   ["/contact", "Contact", 0.75],
@@ -96,11 +94,10 @@ export const SITEMAP_GROUPS: SitemapGroup[] = [
     title: "Blog and guides",
     description: "Rent a car guides, routes and travel news",
     entries: () => {
-      const guides = getGuides();
       return getPostCards().map((p) => {
-        const g = guides.find((x) => x.slug === p.slug);
-        return e(`/blog/${p.slug}`, p.title, g?.category === "Rent a car" ? 0.9 : 0.8, {
-          lastModified: g?.updated || p.date ? new Date(g?.updated || p.date) : undefined,
+        const updated = p.updated || p.date;
+        return e(`/blog/${p.slug}`, p.title, p.category === "Rent a car" ? 0.9 : 0.8, {
+          lastModified: updated ? new Date(updated) : undefined,
           image: `${SITE}${p.img}`,
           group: p.category === "Guides" ? "More guides" : p.category,
         });

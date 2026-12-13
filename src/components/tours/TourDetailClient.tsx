@@ -33,7 +33,7 @@ export default function TourDetailClient({ tour }: { tour: { title: string } }) 
               href={whatsappLink(`Hi Iris Tours! I am interested in the ${tour.title}. Please share the itinerary and price.`)}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center justify-center gap-2 rounded-full bg-[#25D366] py-3 font-semibold text-white hover:bg-[#1fb85a] transition-colors"
+              className="flex items-center justify-center gap-2 rounded-full bg-whatsapp py-3 font-semibold text-white hover:bg-whatsapp-strong transition-colors"
             >
               <FaWhatsapp size={18} />
               WhatsApp
