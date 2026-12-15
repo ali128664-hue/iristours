@@ -101,8 +101,9 @@ export default async function GuidePage({ params }: Props) {
     inLanguage: "en-PK",
     wordCount: minutes * 200,
     mainEntityOfPage: { "@type": "WebPage", "@id": url },
-    author: { "@type": "Organization", name: "Iris Tours", url: SITE_URL },
+    author: { "@id": SITE_URL, "@type": "Organization", name: "Iris Tours", url: SITE_URL },
     publisher: {
+      "@id": SITE_URL,
       "@type": "Organization",
       name: "Iris Tours",
       logo: { "@type": "ImageObject", url: `${SITE_URL}/logo.png` },

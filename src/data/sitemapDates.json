@@ -1,0 +1,21 @@
+{
+  "/": "2026-12-13",
+  "/fleet": "2026-12-13",
+  "/fuel-prices-pakistan": "2026-11-17",
+  "/areas": "2026-11-17",
+  "/blog": "2026-11-22",
+  "/about": "2026-11-17",
+  "/contact": "2026-11-17",
+  "/faq": "2026-11-17",
+  "/gallery": "2026-11-17",
+  "/sitemap": "2026-12-13",
+  "/privacy-policy": "2026-12-13",
+  "/services": "2026-11-17",
+  "/services/airport-transfer": "2026-12-13",
+  "/services/wedding-cars": "2026-12-13",
+  "/services/corporate-rentals": "2026-12-13",
+  "/tours": "2026-11-17",
+  "/fleet/*": "2026-12-13",
+  "/tours/*": "2026-11-17",
+  "/areas/*": "2026-12-13"
+}

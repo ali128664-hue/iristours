@@ -11,8 +11,11 @@ import fleetData from "@/data/fleet.json";
 import toursData from "@/data/tours.json";
 import serviceAreas from "@/data/serviceAreas.json";
 import { getPostCards } from "@/data/guides";
+import sourceDates from "@/data/sitemapDates.json";
+import fuelPrices from "@/data/fuelPrices.json";
+import { SITE_URL } from "@/lib/site";
 
-export const SITE = "https://iristours.net";
+export const SITE = SITE_URL;
 
 export type SitemapEntry = {
   url: string;
@@ -31,11 +34,27 @@ export type SitemapGroup = {
   entries: () => SitemapEntry[];
 };
 
+const dates: Record<string, string> = sourceDates;
+const toDate = (date?: string) => date && Number.isFinite(Date.parse(date)) ? new Date(date) : undefined;
+
+function latestDate(values: (Date | undefined)[]): Date | undefined {
+  return values.reduce<Date | undefined>((latest, value) => value && (!latest || value > latest) ? value : latest, undefined);
+}
+
+function sourceDate(path: string): Date | undefined {
+  const scoped = path.replace(/^\/(fleet|tours|areas)\/[^/]+$/, "/$1/*");
+  const base = toDate(dates[path || "/"] ?? dates[scoped]);
+  if (path === "/fuel-prices-pakistan") return latestDate([base, toDate(fuelPrices.meta.effectiveFrom)]);
+  if (path === "/blog") return latestDate([base, ...getPostCards().map((post) => toDate(post.updated || post.date))]);
+  return base;
+}
+
 const e = (path: string, title: string, priority: number, extra: Partial<SitemapEntry> = {}): SitemapEntry => ({
   url: `${SITE}${path}`,
   title,
   changeFrequency: "daily",
   priority,
+  lastModified: sourceDate(path),
   ...extra,
 });
 
@@ -97,7 +116,7 @@ export const SITEMAP_GROUPS: SitemapGroup[] = [
       return getPostCards().map((p) => {
         const updated = p.updated || p.date;
         return e(`/blog/${p.slug}`, p.title, p.category === "Rent a car" ? 0.9 : 0.8, {
-          lastModified: updated ? new Date(updated) : undefined,
+          lastModified: toDate(updated),
           image: `${SITE}${p.img}`,
           group: p.category === "Guides" ? "More guides" : p.category,
         });
@@ -141,11 +160,12 @@ ${rows}
 
 /** Sitemap index XML listing every group sitemap */
 export function indexXml(): string {
-  const items = SITEMAP_GROUPS.map(
-    (g) => `  <sitemap>
-    <loc>${SITE}/${g.key}-sitemap/sitemap.xml</loc>
-  </sitemap>`
-  ).join("\n");
+  const items = SITEMAP_GROUPS.map((group) => {
+    const latest = latestDate(group.entries().map((entry) => entry.lastModified));
+    return `  <sitemap>
+    <loc>${SITE}/${group.key}-sitemap/sitemap.xml</loc>${latest ? `\n    <lastmod>${latest.toISOString().slice(0, 10)}</lastmod>` : ""}
+  </sitemap>`;
+  }).join("\n");
   return `<?xml version="1.0" encoding="UTF-8"?>
 <?xml-stylesheet type="text/css" href="/sitemap.css"?>
 <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">

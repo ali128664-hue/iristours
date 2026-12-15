@@ -11,6 +11,8 @@ import LatestGuides from "@/components/home/LatestGuides";
 import BankDetailsSection from "@/components/home/BankDetailsSection";
 
 import { Metadata } from "next";
+import { SITE_URL } from "@/lib/site";
+import { BUSINESS_ID, WEBSITE_ID, schemaJson } from "@/lib/structured-data";
 
 // Refresh hourly so newly scheduled blog posts appear without a deploy
 export const revalidate = 3600;
@@ -48,6 +50,21 @@ export const metadata: Metadata = {
 export default function Home() {
   return (
     <>
+      <script
+        id="homepage-schema"
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: schemaJson({
+          "@context": "https://schema.org",
+          "@type": "WebPage",
+          "@id": `${SITE_URL}/#webpage`,
+          url: SITE_URL,
+          name: "Rent a Car in Lahore with Driver | Iris Tours",
+          description: metadata.description,
+          inLanguage: "en",
+          isPartOf: { "@id": WEBSITE_ID },
+          about: { "@id": BUSINESS_ID },
+        }) }}
+      />
       <HeroSection />
       <FeaturedFleet />
       <QuickCategories />

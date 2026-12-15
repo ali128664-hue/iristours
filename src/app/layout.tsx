@@ -10,7 +10,7 @@
  *
  * HOW TO USE:
  *  - To change the site-wide SEO title/description → edit the `metadata` object below
- *  - To change phone/business info for Google → edit the Schema.org `Script` block
+ *  - To change phone/business info for Google → edit src/lib/structured-data.ts and src/lib/site.ts
  *  - To switch Google Analytics → replace both instances of G-F5EG9TRQPR
  *  - To re-verify Google Search Console → replace the `google` verification value
  */
@@ -26,6 +26,8 @@ import MobileBottomBar from "@/components/layout/MobileBottomBar";
 import { CurrencyProvider } from "@/context/CurrencyContext";
 import Script from "next/script";
 import { SpeedInsights } from "@vercel/speed-insights/next";
+import { BUSINESS_SCHEMA, WEBSITE_SCHEMA, schemaJson } from "@/lib/structured-data";
+import { WebMcpTools } from "@/components/agent/WebMcpTools";
 
 // ─── SITE-WIDE SEO METADATA ───────────────────────────────────────────────────
 // These values appear in Google search results and social media link previews.
@@ -97,72 +99,8 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${archivo.variable} ${bricolage.variable}`} suppressHydrationWarning>
       <head>
-        {/* ─── SCHEMA.ORG STRUCTURED DATA ───────────────────────────────────────
-            This JSON-LD block tells Google about your business details.
-            It powers Google's rich result features (business panel, maps, etc.)
-            
-            TO UPDATE:
-            - Company phone → change "telephone" value (currently "+923154973906")
-            - Business address → change the "address" array entries below
-            - WhatsApp number → change the "sameAs" URL at the bottom
-        ──────────────────────────────────────────────────────────────────────── */}
-        <script id="local-business-schema" type="application/ld+json" dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "AutoRental",
-            "name": "Iris Tours & Rental Car Services",
-            "image": "https://iristours.net/logo.png",
-            "@id": "https://iristours.net",
-            "url": "https://iristours.net",
-            // Update phone number here for Schema.org business info
-            "telephone": "+923154973906",
-            "priceRange": "PKR",
-            "currenciesAccepted": "PKR, USD, AED, GBP",
-            "paymentAccepted": "Cash, Credit Card, Debit Card, Online Bank Transfer (IBFT), EasyPaisa, JazzCash",
-            "areaServed": [
-              { "@type": "City", "name": "Lahore" },
-              { "@type": "City", "name": "Islamabad" },
-              { "@type": "City", "name": "Rawalpindi" },
-              { "@type": "City", "name": "Faisalabad" },
-              { "@type": "City", "name": "Multan" },
-              { "@type": "City", "name": "Sialkot" }
-            ],
-            "address": [
-              {
-                // Update business address here (Lahore office)
-                "@type": "PostalAddress",
-                "streetAddress": "143 Street, 153, Sector-H, DHA Phase-1",
-                "addressLocality": "Lahore",
-                "addressRegion": "Punjab",
-                "postalCode": "54000",
-                "addressCountry": "PK"
-              },
-              {
-                // Update business address here (Islamabad office)
-                "@type": "PostalAddress",
-                "streetAddress": "Islamabad",
-                "addressLocality": "Islamabad",
-                "addressRegion": "Islamabad Capital Territory",
-                "addressCountry": "PK"
-              }
-            ],
-            "geo": {
-              "@type": "GeoCoordinates",
-              "latitude": 31.4820,
-              "longitude": 74.4079
-            },
-            "openingHoursSpecification": {
-              "@type": "OpeningHoursSpecification",
-              "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
-              "opens": "00:00",
-              "closes": "23:59"
-            },
-            "sameAs": [
-              "https://wa.me/923154973906",
-              "https://web.facebook.com/people/Iris-tours-Rental-Car/100083145616731/"
-            ]
-          })
-        }} />
+        <script id="local-business-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: schemaJson(BUSINESS_SCHEMA) }} />
+        <script id="website-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: schemaJson(WEBSITE_SCHEMA) }} />
 
         {/* ─── GOOGLE ANALYTICS ─────────────────────────────────────────────────
             Change the ID "G-F5EG9TRQPR" in BOTH lines below if you switch
@@ -189,6 +127,7 @@ export default function RootLayout({
       ──────────────────────────────────────────────────────────────────────── */}
       <body className="antialiased bg-bg-primary text-text-primary min-h-screen flex flex-col">
         <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-full focus:bg-brand-ink focus:px-5 focus:py-3 focus:text-white">Skip to content</a>
+        <WebMcpTools />
         <CurrencyProvider>
           <SmoothScroll>
             <Navbar />
