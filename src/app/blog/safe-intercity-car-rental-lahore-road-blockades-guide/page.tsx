@@ -4,13 +4,13 @@ import { Button } from "@/components/ui/Button";
 
 export const metadata: Metadata = {
   title: "Safe Intercity Travel from Lahore: Fog, Blockades & Detours",
-  description: "Need to travel from Lahore during motorway fog, political sit-ins, or road blockades? Learn how Iris Tours guarantees safe intercity car rental with driver across Punjab, KPK & Islamabad.",
+  description: "Planning an intercity trip from Lahore? Check official road advisories and know when to delay your journey or use an approved diversion.",
   alternates: {
     canonical: "https://iristours.net/blog/safe-intercity-car-rental-lahore-road-blockades-guide",
   },
   openGraph: {
     title: "Safe Intercity Car Rental from Lahore: Road Blockades & Detour Guide | Iris Tours",
-    description: "How to travel safely between Lahore, Islamabad, Multan, and KPK during sudden road closures. Chauffeur-driven sedans and SUVs with live bypass routing.",
+    description: "What to check before leaving Lahore and what to do if fog or an official closure changes your route.",
     url: "https://iristours.net/blog/safe-intercity-car-rental-lahore-road-blockades-guide",
     images: ["https://iristours.net/blog/intercity-safe-car-rental-lahore.jpg"],
     type: "article",
@@ -18,14 +18,14 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Safe Intercity Car Rental from Lahore: Road Blockades, Fog & Detours",
-    description: "Reliable out-of-city car rental from Lahore during highway closures. Iris Tours provides verified chauffeurs and 24/7 bypass routing.",
+    description: "Check road advisories before an intercity trip from Lahore and allow for changes to departure and arrival times.",
     images: ["https://iristours.net/blog/intercity-safe-car-rental-lahore.jpg"],
   },
 };
 
 export default function SafeIntercityCarRentalBlog() {
   const publishDate = "2026-10-15";
-  const todayIso = new Date().toISOString().split("T")[0];
+  const modifiedDate = "2026-12-16";
 
   const blogSchema = {
     "@context": "https://schema.org",
@@ -34,10 +34,10 @@ export default function SafeIntercityCarRentalBlog() {
         "@type": "BlogPosting",
         "@id": "https://iristours.net/blog/safe-intercity-car-rental-lahore-road-blockades-guide#article",
         "headline": "Safe Intercity Car Rental from Lahore: Road Blockades, Winter Fog & Alternate Route Guide",
-        "description": "Comprehensive guide for traveling between Lahore and other Pakistani cities during unexpected road blockades, fog closures, and highway disruptions. Explains alternate bypasses and chauffeur advantages.",
+        "description": "Planning guidance for intercity trips from Lahore when fog, road closures or official diversions may affect travel.",
         "image": "https://iristours.net/blog/intercity-safe-car-rental-lahore.jpg",
         "datePublished": publishDate,
-        "dateModified": todayIso,
+        "dateModified": modifiedDate,
         "author": {
           "@type": "Organization",
           "name": "Iris Tours",
@@ -86,7 +86,7 @@ export default function SafeIntercityCarRentalBlog() {
             "name": "How does Iris Tours handle sudden motorway closures between Lahore and Islamabad?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "When the M-2 or M-3 Motorway is closed due to fog or strikes, our central dispatch coordinates with Motorway Police (NHMP) and redirects vehicles via the N-5 Grand Trunk Road (via Gujranwala, Gujrat, and Jhelum) or the Lahore-Sialkot Motorway (M-11) through Kharian, ensuring passengers reach their destinations safely."
+              "text": "Check the National Highways & Motorway Police travel advisory or call 130 for your route. If a section is closed, use only the alternative listed in the advisory and only if conditions permit. Otherwise, wait or reschedule."
             }
           },
           {
@@ -99,10 +99,10 @@ export default function SafeIntercityCarRentalBlog() {
           },
           {
             "@type": "Question",
-            "name": "Why is private car rental safer than public buses or ride-hailing during road strikes?",
+            "name": "Can booking a private car guarantee arrival during a road closure?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Public buses and trains often suspend operations entirely during protests or heavy smog. Ride-hailing apps cancel out-of-city rides or leave travelers stranded at city outskirts. A dedicated rental car from Iris Tours provides a verified driver who remains with you throughout, with the agility to take rural bypasses and local detours."
+              "text": "No. Road conditions and closures can change. Pickup and arrival times are estimates, and you may need to delay or reschedule your trip."
             }
           }
         ]
@@ -176,7 +176,7 @@ export default function SafeIntercityCarRentalBlog() {
           <div className="flex flex-wrap items-center gap-4 text-xs sm:text-sm text-text-secondary">
             <span>By <strong className="text-text-primary">Iris Tours Security &amp; Logistics Desk</strong></span>
             <span>•</span>
-            <time dateTime={publishDate}>Updated October 2026</time>
+            <time dateTime={modifiedDate}>Updated December 2026</time>
             <span>•</span>
             <span>7 min read</span>
             <span>•</span>
@@ -194,7 +194,7 @@ export default function SafeIntercityCarRentalBlog() {
           />
           <div className="absolute bottom-0 inset-x-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent p-4 sm:p-6 text-white text-xs sm:text-sm">
             <p className="font-medium">
-              Reliable intercity mobility: Iris Tours ensures safe transit from Lahore across Punjab and KPK, even during seasonal smog and unexpected highway diversions.
+              Check the road advisory before leaving Lahore. Fog and road closures can change your departure and arrival plans.
             </p>
           </div>
         </div>
@@ -205,7 +205,7 @@ export default function SafeIntercityCarRentalBlog() {
             <span>🛡️ Why Proactive Route Planning Matters in Pakistan</span>
           </h2>
           <p className="text-text-secondary text-sm leading-relaxed mb-3">
-            In Pakistan, unpredictable events—such as dense winter smog closures, political demonstrations at Faizabad or Muridke, and construction detours—can suddenly paralyze major highways. When traveling from Lahore to other cities, booking an <strong>intercity car rental in Lahore with an experienced commercial chauffeur</strong> is the only method that guarantees alternative route maneuvering, active M-Tag clearance, and reliable door-to-door arrival.
+            Fog, roadworks and other disruptions can affect intercity routes. A chauffeur booking does not override a road closure or guarantee your arrival time.
           </p>
           <div className="flex items-center gap-4 pt-2">
             <a
@@ -222,10 +222,10 @@ export default function SafeIntercityCarRentalBlog() {
         {/* Content Body */}
         <article className="article-body  prose-p:text-text-secondary prose-headings:text-text-primary prose-strong:text-text-primary max-w-none">
           <p className="text-base sm:text-lg leading-relaxed">
-            Anyone who travels frequently out of Lahore knows that highway conditions in Pakistan can shift rapidly. During winter, zero-visibility fog routinely closes the M-2 (Lahore–Islamabad), M-3 (Lahore–Abdul Hakeem/Multan), and M-11 (Lahore–Sialkot) from midnight to late morning. Simultaneously, occasional political rallies or protests can create logjams around major entry gates like the Ravi Toll Plaza, Thokar Niaz Baig, or Faizabad Interchange.
+            Motorway closures can affect individual sections. Check the status of the entire route shortly before leaving, rather than relying on a usual closure or reopening time.
           </p>
           <p>
-            When flights are grounded and public buses suspend operations, high-priority business travel, medical emergencies, and family commitments cannot simply wait. That is why choosing a professional <Link href="/blog/rent-a-car-in-lahore" className="text-accent-primary hover:underline">intercity rent a car in Lahore with driver</Link> from Iris Tours gives you an unmatched safety buffer.
+            If you have an appointment or onward connection, allow extra time and have a plan to reschedule. If conditions deteriorate, delay the journey rather than trying to make up time.
           </p>
 
           <h2 className="text-2xl sm:text-3xl font-bold mt-12 mb-4">
@@ -243,7 +243,7 @@ export default function SafeIntercityCarRentalBlog() {
                   <th className="p-3 sm:p-4">Distance</th>
                   <th className="p-3 sm:p-4">Sedan Rate (Yaris / Corolla)</th>
                   <th className="p-3 sm:p-4">SUV Rate (Fortuner 4x4)</th>
-                  <th className="p-3 sm:p-4">Transit Time</th>
+                  <th className="p-3 sm:p-4">Estimated Transit Time</th>
                 </tr>
               </thead>
               <tbody className="divide-y divide-border-primary/60 bg-bg-secondary/40">
@@ -261,34 +261,34 @@ export default function SafeIntercityCarRentalBlog() {
           </div>
 
           <h2 className="text-2xl sm:text-3xl font-bold mt-12 mb-4">
-            The Iris Tours Playbook: Overcoming Highway Closures
+            What to Do Before and During a Road Closure
           </h2>
 
           <div className="space-y-6 my-6">
             <div className="p-6 rounded-2xl bg-bg-secondary border border-border-primary">
               <h3 className="text-lg font-bold text-accent-primary mb-2">
-                1. Dual Route Strategy (Motorway vs GT Road N-5)
+                1. Follow the Official Diversion or Wait
               </h3>
               <p className="text-sm text-text-secondary">
-                If the M-2 is closed due to fog or protests between Sheikhupura and Pindi Bhattian, our drivers immediately switch to the historic N-5 Grand Trunk Road through Gujranwala and Jhelum, or take the M-11 Sialkot Motorway via Daska and Kharian. We never sit in stationary highway traffic.
+                If a section is closed, use only the alternative listed in the advisory and only if conditions permit. If no suitable alternative is listed, wait or reschedule. Do not enter a closed section.
               </p>
             </div>
 
             <div className="p-6 rounded-2xl bg-bg-secondary border border-border-primary">
               <h3 className="text-lg font-bold text-accent-primary mb-2">
-                2. Live Helpline Coordination with NHMP (130)
+                2. Check NHMP Before Leaving Lahore
               </h3>
               <p className="text-sm text-text-secondary">
-                Our central operations desk continuously updates our drivers with live National Highway &amp; Motorway Police (NHMP) reports. If a section is scheduled for closure at 10 PM, our drivers adjust departure times from Lahore so you cross critical interchanges before gates close.
+                Check the <a href="https://www.nhmp.gov.pk/travel-advisory" className="text-accent-primary hover:underline">National Highways &amp; Motorway Police travel advisory</a> or call <a href="tel:130" className="text-accent-primary hover:underline">130</a> for your exact route. Agree on any change to the pickup time before setting out.
               </p>
             </div>
 
             <div className="p-6 rounded-2xl bg-bg-secondary border border-border-primary">
               <h3 className="text-lg font-bold text-accent-primary mb-2">
-                3. High-Fog Safety Standards
+                3. Recheck Conditions if Visibility Falls
               </h3>
               <p className="text-sm text-text-secondary">
-                All outstation fleet vehicles are equipped with high-penetration amber fog lights, clean defrosters, and fresh windshield wipers. Drivers follow strictly enforced speed limits and convoy discipline when visibility drops.
+                Follow posted restrictions and instructions from patrol officers. If the route is no longer suitable for travel, delay or reschedule.
               </p>
             </div>
 
@@ -307,10 +307,10 @@ export default function SafeIntercityCarRentalBlog() {
           </h2>
           <ul>
             <li>
-              <strong><Link href="/fleet/toyota-corolla-altis-1-6" className="text-accent-primary hover:underline">Toyota Corolla Altis 1.6</Link>:</strong> The most resilient highway cruiser in Pakistan. Smooth on rough road detours and comfortable for up to 4 passengers with full luggage.
+              <strong><Link href="/fleet/toyota-corolla-altis-1-6" className="text-accent-primary hover:underline">Toyota Corolla Altis 1.6</Link>:</strong> A sedan option. Confirm the passenger count and luggage space before booking.
             </li>
             <li>
-              <strong><Link href="/blog/toyota-fortuner-for-rent" className="text-accent-primary hover:underline">Toyota Fortuner 4x4 (Sigma 4)</Link>:</strong> The ultimate security and all-weather vehicle. High road clearance ensures you can bypass waterlogged roads or unpaved diversions without hesitation.
+              <strong><Link href="/blog/toyota-fortuner-for-rent" className="text-accent-primary hover:underline">Toyota Fortuner 4x4 (Sigma 4)</Link>:</strong> An SUV option. Higher ground clearance does not make flooded roads safe to cross.
             </li>
             <li>
               <strong><Link href="/fleet/honda-civic" className="text-accent-primary hover:underline">Honda Civic RS / Hyundai Sonata</Link>:</strong> Executive comfort for corporate meetings and VIP arrivals in Islamabad or Faisalabad.
@@ -320,10 +320,10 @@ export default function SafeIntercityCarRentalBlog() {
           {/* CTA Box */}
           <div className="mt-14 p-8 bg-gradient-to-br from-bg-secondary via-bg-secondary to-accent-primary/10 rounded-3xl border border-accent-primary/30 text-center shadow-xl">
             <h3 className="text-2xl sm:text-3xl font-bold text-text-primary mb-3">
-              Book Safe Intercity Travel from Lahore Today
+              Request Intercity Transport from Lahore
             </h3>
             <p className="text-text-secondary text-sm max-w-lg mx-auto mb-6">
-              Travel comfortably without worrying about highway closures or driver fatigue. Transparent pricing, verified chauffeurs, and 24/7 dispatch.
+              Share your pickup point, destination and preferred travel date. Pickup and arrival times may change with road conditions.
             </p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
               <a
