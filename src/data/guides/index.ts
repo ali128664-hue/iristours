@@ -38,6 +38,7 @@ export type PostCard = {
   desc: string;
   img: string;
   date: string;
+  publishedAt?: string;
   updated?: string;
   readingTime: string;
   category: string;
@@ -45,13 +46,14 @@ export type PostCard = {
 
 /** Every published post (guides + older posts), newest first */
 export function getPostCards(): PostCard[] {
-  return [
+  const cards: PostCard[] = [
     ...publishedGuides().map((g) => ({
       slug: g.slug,
       title: g.title,
       desc: g.description,
       img: g.image,
       date: g.date,
+      publishedAt: g.publishedAt,
       updated: g.updated,
       readingTime: `${readingMinutes(g)} min read`,
       category: g.category,
@@ -66,7 +68,12 @@ export function getPostCards(): PostCard[] {
       readingTime: b.readingTime || "5 min read",
       category: "Guides",
     })),
-  ].sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0));
+  ];
+  return cards.sort((a, b) => {
+    const byDate = b.date.localeCompare(a.date);
+    if (byDate) return byDate;
+    return (Date.parse(b.publishedAt ?? "") || 0) - (Date.parse(a.publishedAt ?? "") || 0);
+  });
 }
 
 /** Up to `n` related posts: the guide's own picks first, then same category. */

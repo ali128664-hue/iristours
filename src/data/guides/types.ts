@@ -36,6 +36,8 @@ export type Guide = {
   category: "Rent a car" | "Cars" | "Routes" | "Travel news" | "Lahore";
   /** ISO date, e.g. "2026-11-18" */
   date: string;
+  /** Actual release timestamp for ordering posts published on the same date. */
+  publishedAt?: string;
   /** Last reviewed (ISO date) — shown as "Updated" */
   updated?: string;
   image: string;
