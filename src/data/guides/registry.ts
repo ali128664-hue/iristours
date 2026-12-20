@@ -30,11 +30,12 @@ import part19 from "./part19";
 import dec13Release from "./dec13-release";
 import dec14Release from "./dec14-release";
 import dec15Release from "./dec15-release";
+import dec20Release from "./dec20-release";
 
 /** Every guide, including ones scheduled for future dates */
 export const ALL_GUIDES: Guide[] = [
   ...part1, ...part2, ...part3, ...part4, ...part5, ...part6, ...part7, ...part8,
-  ...part9, ...part10, ...part11, ...part12, ...part13, ...part14, ...part15, ...part16, ...part17, ...part18, ...part19, ...dec13Release, ...dec14Release, ...dec15Release,
+  ...part9, ...part10, ...part11, ...part12, ...part13, ...part14, ...part15, ...part16, ...part17, ...part18, ...part19, ...dec13Release, ...dec14Release, ...dec15Release, ...dec20Release,
 ];
 
 /** Today's date in Pakistan (UTC+5) as YYYY-MM-DD */
