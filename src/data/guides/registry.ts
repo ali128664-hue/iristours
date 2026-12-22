@@ -33,11 +33,12 @@ import dec15Release from "./dec15-release";
 import dec20Release from "./dec20-release";
 import dec20NightRelease from "./dec20-night-release";
 import dec21Masala from "./dec21-masala";
+import dec22Release from "./dec22-release";
 
 /** Every guide, including ones scheduled for future dates */
 export const ALL_GUIDES: Guide[] = [
   ...part1, ...part2, ...part3, ...part4, ...part5, ...part6, ...part7, ...part8,
-  ...part9, ...part10, ...part11, ...part12, ...part13, ...part14, ...part15, ...part16, ...part17, ...part18, ...part19, ...dec13Release, ...dec14Release, ...dec15Release, ...dec20Release, ...dec20NightRelease, ...dec21Masala,
+  ...part9, ...part10, ...part11, ...part12, ...part13, ...part14, ...part15, ...part16, ...part17, ...part18, ...part19, ...dec13Release, ...dec14Release, ...dec15Release, ...dec20Release, ...dec20NightRelease, ...dec21Masala, ...dec22Release,
 ];
 
 /** Today's date in Pakistan (UTC+5) as YYYY-MM-DD */
