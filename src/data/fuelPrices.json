@@ -2,19 +2,19 @@
   "pakistan": {
     "petrol": {
       "name": "Petrol (Premier Euro 5)",
-      "price": 305,
-      "previousPrice": 303,
-      "change": 2,
-      "changePercent": 0.66,
+      "price": 306,
+      "previousPrice": 305,
+      "change": 1,
+      "changePercent": 0.33,
       "unit": "L",
       "status": "verified"
     },
     "diesel": {
       "name": "High-Speed Diesel (Hi-Cetane Euro 5)",
-      "price": 314,
-      "previousPrice": 313,
-      "change": 1,
-      "changePercent": 0.32,
+      "price": 313,
+      "previousPrice": 314,
+      "change": -1,
+      "changePercent": -0.32,
       "unit": "L",
       "status": "verified"
     },
@@ -56,15 +56,15 @@
     }
   },
   "meta": {
-    "effectiveFrom": "2026-12-29",
+    "effectiveFrom": "2026-12-30",
     "nextExpectedRevision": "January 01, 2027",
-    "lastChecked": "2026-12-29T01:43:17.995Z",
+    "lastChecked": "2026-12-29T23:24:20.023Z",
     "source": "OilPrices.pk (Live OGRA Notified Feed)",
     "isLiveVerified": true
   },
   "exchangeRates": {
     "base": "USD",
-    "lastUpdated": "2026-12-29T01:43:17.457Z",
+    "lastUpdated": "2026-12-29T23:24:19.776Z",
     "rates": {
       "USD": 1,
       "PKR": 276.676918,
@@ -88,10 +88,10 @@
       "code": "PK",
       "currency": "PKR",
       "flag": "🇵🇰",
-      "petrolLocal": 305,
-      "dieselLocal": 314,
-      "petrolUsd": 1.102,
-      "dieselUsd": 1.135
+      "petrolLocal": 306,
+      "dieselLocal": 313,
+      "petrolUsd": 1.106,
+      "dieselUsd": 1.131
     },
     {
       "country": "United Arab Emirates",
@@ -226,6 +226,14 @@
   ],
   "history": [
     {
+      "date": "Dec 30, 2026",
+      "petrolPrice": 306,
+      "petrolChange": 1,
+      "dieselPrice": 313,
+      "dieselChange": -1,
+      "notes": "Rate revision recorded from the live price feed."
+    },
+    {
       "date": "Dec 29, 2026",
       "petrolPrice": 305,
       "petrolChange": 2,
@@ -335,14 +343,6 @@
       "petrolChange": 2,
       "dieselPrice": 340,
       "dieselChange": 0,
-      "notes": "Rate revision recorded from the live price feed."
-    },
-    {
-      "date": "Dec 02, 2026",
-      "petrolPrice": 310,
-      "petrolChange": 0,
-      "dieselPrice": 340,
-      "dieselChange": -1,
       "notes": "Rate revision recorded from the live price feed."
     }
   ],
