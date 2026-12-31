@@ -14,8 +14,8 @@ import { Metadata } from "next";
 import { SITE_URL } from "@/lib/site";
 import { BUSINESS_ID, WEBSITE_ID, schemaJson } from "@/lib/structured-data";
 
-// Refresh hourly so newly scheduled blog posts appear without a deploy
-export const revalidate = 3600;
+// Refresh every 15 minutes so newly scheduled blog posts appear without a deploy
+export const revalidate = 900;
 
 export const metadata: Metadata = {
   title: { absolute: "Rent a Car in Lahore with Driver | Iris Tours" },

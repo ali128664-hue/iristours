@@ -7,8 +7,8 @@ import { getPostCards, type PostCard } from "@/data/guides";
 import BlogExplorer from "@/components/blog/BlogExplorer";
 import CtaBand from "@/components/ui/CtaBand";
 
-// Refresh hourly so scheduled posts appear on their date
-export const revalidate = 3600;
+// Refresh every 15 minutes so scheduled posts appear on their date
+export const revalidate = 900;
 
 export const metadata: Metadata = {
   title: "Lahore Car Rental Blog: Rates, Routes & Travel Guides",

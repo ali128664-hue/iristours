@@ -23,9 +23,9 @@ import fleetData from "@/data/fleet.json";
 import { SITE_URL, PHONE, whatsappLink } from "@/lib/site";
 
 // Published guides are built ahead of time; scheduled ones render (and are
-// cached) on first visit after their date. Pages refresh hourly.
+// cached) on first visit after their date. Pages refresh every 15 minutes.
 export const dynamicParams = true;
-export const revalidate = 3600;
+export const revalidate = 900;
 
 export function generateStaticParams() {
   return getGuides().map((g) => ({ slug: g.slug }));

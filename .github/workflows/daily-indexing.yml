@@ -2,10 +2,12 @@ name: Daily Indexing (IndexNow)
 
 # Submits every URL from the sitemaps to IndexNow (Bing, Yandex and others)
 # once a day, and again shortly after each push to master so new blog posts
-# are discovered quickly. Google reads the sitemap from Search Console.
+# are discovered quickly. The 01:17 run also opens the blog, home and sitemap
+# pages so the guide scheduled for 1 AM shows up right away. Google reads the sitemap from Search Console.
 
 on:
   schedule:
+    - cron: '17 20 * * *'  # every day, 01:17 Pakistan time (after the 1 AM guide)
     - cron: '30 2 * * *'   # every day, 07:30 Pakistan time
   push:
     branches: [master]
@@ -27,5 +29,7 @@ jobs:
       - name: Wait for the new version to go live (push only)
         if: github.event_name == 'push'
         run: sleep 900
+      - name: Refresh the pages that list new guides
+        run: node scripts/warm-new-guides.mjs
       - name: Submit URLs to IndexNow
         run: node scripts/indexnow.mjs

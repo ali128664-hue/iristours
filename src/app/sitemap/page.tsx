@@ -12,8 +12,8 @@ import PageHeader from "@/components/ui/PageHeader";
 import { Section } from "@/components/ui/Section";
 import { SITEMAP_GROUPS, SITE, type SitemapEntry } from "@/lib/sitemaps";
 
-// Refresh hourly so scheduled blog posts appear on their date
-export const revalidate = 3600;
+// Refresh every 15 minutes so scheduled blog posts appear on their date
+export const revalidate = 900;
 
 const pageTitle = "Sitemap: Every Page on Iris Tours";
 const description =

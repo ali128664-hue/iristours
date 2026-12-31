@@ -1,10 +1,10 @@
 /**
  * registry.ts — every guide (published and scheduled) plus the publish rule.
  *
- * SCHEDULING: a guide goes live automatically on its `date` (Pakistan time,
- * from midnight). Until then it is hidden everywhere: blog list, homepage,
+ * SCHEDULING: a guide goes live automatically on its `date` at 1 AM Pakistan
+ * time (PUBLISH_HOUR_PK). Until then it is hidden everywhere: blog list, homepage,
  * sitemap, related links, and its own URL returns 404. Pages that list
- * guides refresh every hour, so no new deploy is needed on the day.
+ * guides refresh every 15 minutes, so no new deploy is needed on the day.
  */
 
 import type { Guide } from "./types";
@@ -34,11 +34,15 @@ import dec20Release from "./dec20-release";
 import dec20NightRelease from "./dec20-night-release";
 import dec21Masala from "./dec21-masala";
 import dec22Release from "./dec22-release";
+import jan2027a from "./jan2027-a";
+import jan2027b from "./jan2027-b";
+import jan2027c from "./jan2027-c";
 
 /** Every guide, including ones scheduled for future dates */
 export const ALL_GUIDES: Guide[] = [
   ...part1, ...part2, ...part3, ...part4, ...part5, ...part6, ...part7, ...part8,
   ...part9, ...part10, ...part11, ...part12, ...part13, ...part14, ...part15, ...part16, ...part17, ...part18, ...part19, ...dec13Release, ...dec14Release, ...dec15Release, ...dec20Release, ...dec20NightRelease, ...dec21Masala, ...dec22Release,
+  ...jan2027a, ...jan2027b, ...jan2027c,
 ];
 
 /** Today's date in Pakistan (UTC+5) as YYYY-MM-DD */
@@ -46,14 +50,22 @@ export function todayPK(): string {
   return new Date(Date.now() + 5 * 60 * 60 * 1000).toISOString().slice(0, 10);
 }
 
-export function isPublished(g: Pick<Guide, "date">): boolean {
-  return g.date <= todayPK();
+/** Guides go live at this hour, Pakistan time */
+const PUBLISH_HOUR_PK = 1;
+
+/** Latest guide date that is live now (moves to the new day at PUBLISH_HOUR_PK) */
+function publishDayPK(): string {
+  return new Date(Date.now() + (5 - PUBLISH_HOUR_PK) * 60 * 60 * 1000).toISOString().slice(0, 10);
 }
 
-/** Published guides only (call it each time; the answer changes at midnight) */
+export function isPublished(g: Pick<Guide, "date">): boolean {
+  return g.date <= publishDayPK();
+}
+
+/** Published guides only (call it each time; the answer changes at 1 AM) */
 export function publishedGuides(): Guide[] {
-  const today = todayPK();
-  return ALL_GUIDES.filter((g) => g.date <= today);
+  const day = publishDayPK();
+  return ALL_GUIDES.filter((g) => g.date <= day);
 }
 
 /** False for a /blog/<slug> link whose guide is still scheduled */

@@ -3,7 +3,7 @@ import { getPostCards } from "@/data/guides";
 import { keyPageLinks } from "@/lib/agent/discovery";
 import { SITE_URL } from "@/lib/site";
 
-export const revalidate = 3600;
+export const revalidate = 900;
 
 const label = (value: string) => value.replace(/[\\[\]]/g, "\\$&");
 
