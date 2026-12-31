@@ -14,9 +14,10 @@ const guides: Guide[] = [
     keywords: ["visa appointment lahore transport", "rent a car lahore one day", "biometrics appointment lahore", "car with driver from faisalabad to lahore visa"],
     category: "Lahore",
     date: "2027-01-22",
-    image: "/blog/chahar-bagh-friends-plan-inline.webp",
-    imageAlt: "Family going through plans together at a table",
-    imageCaption: "Illustrative image.",
+    image: "/blog/jan-2027/covers/visa-biometrics-appointment-day-lahore-car.webp",
+    imageAlt: "Family checking papers together inside a car",
+    imageCaption: "Illustrative image made with AI.",
+    imageDimensions: { width: 1031, height: 580 },
     intro: `You waited weeks for the slot. The appointment itself may take 20 minutes. Everything that can spoil it, such as fog, a wrong branch or one missing photocopy, happens before you reach the door. If you are travelling to **Lahore for a visa or biometrics appointment**, plan the day around arriving early and being bored.`,
     sections: [
       {
@@ -70,9 +71,10 @@ If a document is missing, the car becomes useful again. The nearest photocopy sh
     keywords: ["rent a car harbanspura lahore", "rent a car canal road lahore", "car with driver fateh garh lahore", "rent a car taj bagh lahore"],
     category: "Rent a car",
     date: "2027-01-23",
-    image: "/blog/chahar-bagh-family-van-inline.webp",
-    imageAlt: "Family with children getting into a white van in the evening",
-    imageCaption: "Illustrative image.",
+    image: "/blog/jan-2027/covers/rent-a-car-harbanspura-canal-east-lahore.webp",
+    imageAlt: "Children with backpacks climbing into a white van",
+    imageCaption: "Illustrative image made with AI.",
+    imageDimensions: { width: 1031, height: 580 },
     intro: `Ask someone in Gulberg where Harbanspura is and they will wave vaguely east. People who live there know what they have: the Canal at the door, a Ring Road interchange close by and the airport nearer than for most of Lahore. A **rented car in Harbanspura** suits families who need those links now and then, not a second car every day.`,
     sections: [
       {
@@ -121,9 +123,10 @@ Check the ceremony time first, since it changes with the season, and carry origi
     keywords: ["car with driver lahore hours", "rent a car lahore overtime", "driver charges lahore", "rent a car with driver in lahore"],
     category: "Rent a car",
     date: "2027-01-24",
-    image: "/blog/dolmen-lahore-return-pickup.webp",
-    imageAlt: "Family waiting at a kerb for their car in the evening",
-    imageCaption: "Illustrative image.",
+    image: "/blog/jan-2027/covers/driver-hours-overtime-waiting-car-rental-lahore.webp",
+    imageAlt: "Driver drinking tea beside his parked car",
+    imageCaption: "Illustrative image made with AI.",
+    imageDimensions: { width: 1031, height: 580 },
     intro: `Most arguments about a hired car are not about the car. They are about 11:40 pm. The customer thinks a day ends at midnight, the driver thinks it ended two hours ago, and no one wrote it down. Five minutes of questions before you **rent a car with a driver in Lahore** will spare you that.`,
     sections: [
       {

@@ -14,9 +14,10 @@ const guides: Guide[] = [
     keywords: ["rent a car in lahore", "rent a car lahore 2027", "weekly car rental lahore", "monthly car rental lahore"],
     category: "Rent a car",
     date: "2027-01-01",
-    image: "/categories/about_fleet.jpg",
-    imageAlt: "Two SUVs and a white sedan parked outside a glass building at dusk",
-    imageCaption: "Illustrative image.",
+    image: "/blog/jan-2027/covers/rent-a-car-lahore-2027-day-week-or-month.webp",
+    imageAlt: "White sedan, silver SUV and black SUV parked in a row at sunrise",
+    imageCaption: "Illustrative image made with AI.",
+    imageDimensions: { width: 1120, height: 630 },
     intro: `Most people who **rent a car in Lahore** ask for the day rate first, then multiply it. That is often the expensive way to do it. If you need a car for more than a few days, the weekly or monthly rate can cost less than the days you were about to pay for, even if the car sits parked for part of the time.`,
     sections: [
       {
@@ -169,9 +170,10 @@ For most patients a sedan with the front seat pushed back is comfortable. After 
     keywords: ["liberty market lahore car", "rent a car gulberg lahore", "wedding shopping lahore", "car with driver for shopping lahore"],
     category: "Lahore",
     date: "2027-01-04",
-    image: "/blog/dolmen-lahore-shopping-boot.webp",
-    imageAlt: "Shopping bags and a folded stroller in an open car boot",
-    imageCaption: "Illustrative image.",
+    image: "/blog/jan-2027/covers/liberty-market-wedding-shopping-car-with-driver.webp",
+    imageAlt: "Mother and two daughters loading shopping bags into a car near a lit market",
+    imageCaption: "Illustrative image made with AI.",
+    imageDimensions: { width: 1120, height: 630 },
     intro: `Wedding shopping at **Liberty Market** is not one errand. It is matching a dupatta, collecting shoes, arguing about a clutch and going back to the first shop. The market is walkable; the bags are not. Keep a car and driver for the day and the boot becomes your locker.`,
     sections: [
       {
@@ -482,9 +484,10 @@ The airport is one of the easier trips from here because you avoid the city cent
     keywords: ["rent a car lahore with fuel", "car rental lahore fuel included", "rent a car in lahore rates", "car rental fuel policy pakistan"],
     category: "Rent a car",
     date: "2027-01-10",
-    image: "/blog/rent-a-car-lahore-fleet-lineup.jpg",
-    imageAlt: "White sedan and two SUVs in a car park",
-    imageCaption: "Illustrative image.",
+    image: "/blog/jan-2027/covers/car-rental-lahore-fuel-policy-explained.webp",
+    imageAlt: "Hand filling petrol in a white car",
+    imageCaption: "Illustrative image made with AI.",
+    imageDimensions: { width: 1031, height: 580 },
     intro: `"Rs. 7,000" from one company and "Rs. 11,000" from another may be the same price. The difference is often one unspoken word: fuel. Before you **rent a car in Lahore**, find out which kind of quote you are holding.`,
     sections: [
       {

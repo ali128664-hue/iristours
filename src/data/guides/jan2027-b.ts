@@ -14,9 +14,10 @@ const guides: Guide[] = [
     keywords: ["car with driver for elderly lahore", "wheelchair friendly car rental lahore", "rent a car lahore for parents", "comfortable car rental lahore"],
     category: "Rent a car",
     date: "2027-01-12",
-    image: "/blog/lahore-safari-rest-break.webp",
-    imageAlt: "Older couple resting on a park bench with their grandchild",
-    imageCaption: "Illustrative image.",
+    image: "/blog/jan-2027/covers/car-with-driver-elderly-parents-wheelchair-lahore.webp",
+    imageAlt: "Driver loading a wheelchair while an older man sits in the front seat",
+    imageCaption: "Illustrative image made with AI.",
+    imageDimensions: { width: 1024, height: 576 },
     intro: `For most passengers the best car is the nicest one. For a parent with bad knees it is the one they can get into without help. If you are looking for a **car with a driver for elderly parents in Lahore**, forget the badge for a minute and think about the seat.`,
     sections: [
       {
@@ -120,9 +121,10 @@ For weddings and big family trips, one [Hiace](/fleet/toyota-hiace-grand-cabin) 
     keywords: ["house hunting lahore", "property visit car lahore", "rent a car in lahore", "car with driver property viewing"],
     category: "Lahore",
     date: "2027-01-14",
-    image: "/blog/masala-cover.webp",
-    imageAlt: "Family of four walking towards a modern building",
-    imageCaption: "Illustrative image.",
+    image: "/blog/jan-2027/covers/house-hunting-lahore-car-with-driver.webp",
+    imageAlt: "Couple looking at a house from the street",
+    imageCaption: "Illustrative image made with AI.",
+    imageDimensions: { width: 1024, height: 576 },
     intro: `Property agents are happy to drive you around. That is kind of them, and it also means you see the roads they choose, in the order they choose, at the time of day that flatters the house. For the biggest purchase of your life, take **your own car and driver for the day**.`,
     sections: [
       {
@@ -230,9 +232,10 @@ Running shifts every day? Compare offers using our notes on [monthly staff trans
     keywords: ["safe car rental for women lahore", "women travelling alone lahore", "rent a car lahore safe driver", "car with driver lahore ladies"],
     category: "Rent a car",
     date: "2027-01-16",
-    image: "/blog/chahar-bagh-meeting-pin-inline.webp",
-    imageAlt: "Person checking a map pin on a phone in the evening",
-    imageCaption: "Illustrative image.",
+    image: "/blog/jan-2027/covers/women-travelling-alone-lahore-car-safety-checklist.webp",
+    imageAlt: "Woman checking her phone beside a silver sedan at dusk",
+    imageCaption: "Illustrative image made with AI.",
+    imageDimensions: { width: 953, height: 536 },
     intro: `A pre-booked car can feel safer than waving one down, but "pre-booked" is only as good as the details you hold. This checklist is for women **hiring a car with a driver in Lahore** on their own: for work, a hospital visit, university or a flight at an awkward hour. Use it with any company, including us.`,
     sections: [
       {
@@ -336,9 +339,10 @@ Only need the car from seven to midnight? Ask for an [evening or half-day quote]
     keywords: ["rent a car shahdara lahore", "car with driver shahdara", "shahdara to lahore airport car", "rent a car ravi lahore"],
     category: "Rent a car",
     date: "2027-01-18",
-    image: "/blog/fort-night-guided-courtyard-inline.webp",
-    imageAlt: "Visitors walking through a historic courtyard at dusk",
-    imageCaption: "Illustrative image.",
+    image: "/blog/jan-2027/covers/rent-a-car-shahdara-ravi-lahore.webp",
+    imageAlt: "White sedan crossing a river bridge on a misty morning",
+    imageCaption: "Illustrative image made with AI.",
+    imageDimensions: { width: 953, height: 536 },
     intro: `Shahdara was once the royal approach to Lahore. Today it is a crowded suburb whose life is ruled by one question: how is the bridge? Everything to the south means crossing the Ravi. **Renting a car in Shahdara** is mostly about choosing when to cross and doing it once, not three times.`,
     sections: [
       {
@@ -442,9 +446,10 @@ Book this car separately from the baraat cars so nobody "borrows" it for a guest
     keywords: ["rent a car davis road lahore", "car rental near lahore hotels", "hotel car hire lahore", "rent a car mall road lahore"],
     category: "Rent a car",
     date: "2027-01-20",
-    image: "/categories/luxury.jpg",
-    imageAlt: "Black luxury sedan outside a hotel entrance at night",
-    imageCaption: "Illustrative image.",
+    image: "/blog/jan-2027/covers/rent-a-car-davis-road-lahore-hotels-business.webp",
+    imageAlt: "Businessman with a cabin bag walking towards a black sedan",
+    imageCaption: "Illustrative image made with AI.",
+    imageDimensions: { width: 953, height: 536 },
     intro: `The stretch between The Mall, Davis Road and Egerton Road holds several of Lahore's long-standing business hotels, with the Chamber of Commerce and Assembly nearby. If you are here for two nights of meetings, the first decision is at the front desk: the **hotel's car, or your own booking?**`,
     sections: [
       {
@@ -494,9 +499,10 @@ A [Corolla Altis](/fleet/toyota-corolla-altis-1-6) is a normal, unfussy business
     keywords: ["canal road lahore", "lahore canal road traffic", "rent a car in lahore with driver", "lahore driving guide"],
     category: "Lahore",
     date: "2027-01-21",
-    image: "/blog/chauffeur-rental.jpg",
-    imageAlt: "Chauffeur holding the door of a black sedan on a leafy street",
-    imageCaption: "Illustrative image.",
+    image: "/blog/jan-2027/covers/lahore-canal-road-driving-guide.webp",
+    imageAlt: "White sedan on a leafy road beside the water",
+    imageCaption: "Illustrative image made with AI.",
+    imageDimensions: { width: 1031, height: 580 },
     intro: `If Lahore has a spine, it is the **Canal**. The road runs along both banks from the Thokar side through the middle of the city and out towards Harbanspura, dipping under major junctions instead of stopping at them. Understand it and half of Lahore makes sense. Miss a turn and you will understand it very quickly.`,
     sections: [
       {
