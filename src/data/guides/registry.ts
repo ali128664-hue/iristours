@@ -34,6 +34,7 @@ import dec20Release from "./dec20-release";
 import dec20NightRelease from "./dec20-night-release";
 import dec21Masala from "./dec21-masala";
 import dec22Release from "./dec22-release";
+import dec31Release from "./dec31-release";
 import jan2027a from "./jan2027-a";
 import jan2027b from "./jan2027-b";
 import jan2027c from "./jan2027-c";
@@ -42,6 +43,7 @@ import jan2027c from "./jan2027-c";
 export const ALL_GUIDES: Guide[] = [
   ...part1, ...part2, ...part3, ...part4, ...part5, ...part6, ...part7, ...part8,
   ...part9, ...part10, ...part11, ...part12, ...part13, ...part14, ...part15, ...part16, ...part17, ...part18, ...part19, ...dec13Release, ...dec14Release, ...dec15Release, ...dec20Release, ...dec20NightRelease, ...dec21Masala, ...dec22Release,
+  ...dec31Release,
   ...jan2027a, ...jan2027b, ...jan2027c,
 ];
 
