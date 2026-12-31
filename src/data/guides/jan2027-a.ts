@@ -68,9 +68,10 @@ Send your dates and rough plan on WhatsApp and ask for **two quotes, daily and w
     keywords: ["rent a car thokar niaz baig", "rent a car multan road lahore", "car pickup thokar lahore", "rent a car sabzazar lahore"],
     category: "Rent a car",
     date: "2027-01-02",
-    image: "/blog/intercity-safe-car-rental-lahore.jpg",
-    imageAlt: "Driver standing beside a white sedan near motorway signs",
-    imageCaption: "Illustrative image.",
+    image: "/blog/jan-2027/covers/rent-a-car-thokar-niaz-baig-multan-road-lahore.webp",
+    imageAlt: "Traveller with a suitcase being greeted at a petrol station",
+    imageCaption: "Illustrative image made with AI.",
+    imageDimensions: { width: 1200, height: 675 },
     intro: `Thokar Niaz Baig is where Lahore begins for anyone coming off the M-2. Canal Road, Multan Road and Raiwind Road all meet here, which makes it handy and confusing in equal measure. If you want to **rent a car at Thokar Niaz Baig**, the booking is the easy part. Finding each other is what goes wrong.`,
     sections: [
       {
@@ -120,9 +121,10 @@ In January, check for fog before you set off. The M-2 can close at night and in 
     keywords: ["rent a car shadman lahore", "rent a car jail road lahore", "car for hospital attendants lahore", "car with driver shadman"],
     category: "Rent a car",
     date: "2027-01-03",
-    image: "/blog/masala-meet.webp",
-    imageAlt: "Family with an older relative waiting together at a covered entrance",
-    imageCaption: "Illustrative image.",
+    image: "/blog/jan-2027/covers/rent-a-car-shadman-jail-road-hospitals-lahore.webp",
+    imageAlt: "Son helping his elderly mother out of a white sedan at an entrance",
+    imageCaption: "Illustrative image made with AI.",
+    imageDimensions: { width: 1200, height: 675 },
     intro: `Jail Road and Shadman hold some of Lahore's busiest hospitals, including Services Hospital and the Punjab Institute of Cardiology. When a relative is admitted, the patient stays put but the family does not. Someone needs a change of clothes, someone has a night shift at the bedside, and parking is a daily fight. One **car with a driver** can carry all of that if you plan it as a rota.`,
     sections: [
       {
@@ -217,9 +219,10 @@ A Yaris with a driver starts at {{rate:toyota-yaris}} a day in the city, with fu
     keywords: ["rent a car mall road lahore", "car with driver mall road", "lahore high court car hire", "official work day lahore car"],
     category: "Rent a car",
     date: "2027-01-05",
-    image: "/blog/visiting-client-transport-lahore.jpg",
-    imageAlt: "Two men with briefcases walking beside a dark sedan",
-    imageCaption: "Illustrative image.",
+    image: "/blog/jan-2027/covers/rent-a-car-mall-road-lahore-court-office-visits.webp",
+    imageAlt: "Man holding a file beside a sedan with an old brick building behind",
+    imageCaption: "Illustrative image made with AI.",
+    imageDimensions: { width: 1200, height: 675 },
     intro: `The Mall, officially Shahrah-e-Quaid-e-Azam, still carries much of Lahore's formal business: the High Court, the General Post Office, bank branches, the Punjab Assembly and government offices on the streets around it. If you have come from another city to settle a property matter or sign papers, **renting a car on Mall Road** for the day means one trip instead of three.`,
     sections: [
       {
@@ -269,9 +272,10 @@ For meetings with clients instead of clerks, the [visiting client guide](/blog/v
     keywords: ["rent a car lake city lahore", "rent a car raiwind road lahore", "car with driver raiwind road", "lake city lahore transport"],
     category: "Rent a car",
     date: "2027-01-06",
-    image: "/blog/lahore-safari-family-cover.webp",
-    imageAlt: "Family walking along a tree-lined path",
-    imageCaption: "Illustrative image.",
+    image: "/blog/jan-2027/covers/rent-a-car-lake-city-raiwind-road-lahore.webp",
+    imageAlt: "Couple with a bag beside a grey 7-seater outside a house",
+    imageCaption: "Illustrative image made with AI.",
+    imageDimensions: { width: 1200, height: 675 },
     intro: `Lake City and the societies off Raiwind Road trade distance for space. The houses are bigger, the roads are quieter, and almost everything else is a drive away. A family with one car feels that every weekday. A **rented car with a driver** makes sense here when you treat it as the second car, used on the days that need two.`,
     sections: [
       {
